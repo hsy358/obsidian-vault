@@ -26,16 +26,32 @@ related_notes:
 |---|---|
 | 仓库 | `datawhalechina/dive-into-embodied-ai` ✅ 真实存在，非笔误 |
 | 建仓时间 | 2026-04-28（`created_at`）；最后推送 2026-11-29 |
-| 热度 | ⭐ **897 stars** / 89 forks（建仓约 7 个月，中文教程里算相当能打） |
+| 热度 | ⭐ **904 stars** / 90 forks（建仓约 7 个月，中文教程里算相当能打；首轮核实 897→904 为同日增长） |
 | 许可 | README 徽章写 **CC BY-NC-SA 4.0**（署名-非商业性使用-相同方式共享）；⚠️ **仓库根目录无 `LICENSE` 文件**，GitHub API `license` 字段返回 `null` → **仅 README 声明，非标准许可文件** |
 | 语言构成 | Python 5.86 MB（绝对主力）+ JS 0.50 MB + Shell 0.30 MB + TS 0.27 MB；C++ 仅 3.6 KB（基本没有真机 C++ 交付） |
 | 站点 | Docusaurus + Tailwind，docs 分 `introduction / foundations / practices / overview` 四段 + 独立的 `simulation/`（浏览器内 MuJoCo WASM） |
 | 配套代码 | `codes/foundations/{perception, robotics-and-ros2, world-model}` + `codes/practices/{amd, humanoid, quadruped, vla}` |
 | 自动化脚本 | `scripts/check-simulation.mjs`、`check-simulation-models.mjs`、`check-playgrounds.cjs`、`check-i18n.cjs`、`export-pupper-web.py` 等 30+ 个校验脚本 |
-| 在线仿真 | 浏览器直接跑，**7 款机器人**：Unitree Go2 / G1 / H1 / H1-2 / Pupper v3 / MicroDuck / Quaddle，支持**实时外力推撞（按 `P`）**抗扰测试 |
+| 在线仿真 | 浏览器直接跑，**7 款机器人**：Unitree Go2 / G1 / H1 / H1-2 / Pupper v3 / MicroDuck / Quaddle，支持**实时外力推撞（按 `P`）**抗扰测试；站点统计口径 **7 款机器人 · 29 篇完整实战 · 0 配置上手体验** |
 
 > 💡 公众号原文（动力智造实验室，2026-11-30 10:20 发）只是这个仓库的**推广贴图**，正文很短；
 > 真正的信息量在仓库文档本身 —— 下面都是抓 README / docs 目录 / 实战总览得到的。
+
+### 0.1 补充核实（第二轮，补 4 张配图里的信息）
+
+公众号原文是**微信「贴图号」格式**（`appmsg_type=9`），正文主体其实是 **4 张长图**，文字只是一段摘要。
+已抓图落盘 `2-Areas/公众号文章/images/2026-11-30_Datawhale具身智能教程_0{1..4}_*.png`，图里比文字多出的信息：
+
+| 配图 | 新增信息 |
+|---|---|
+| 1 项目主页 | README 首屏的**三步学习法**（① 先建学习地图 → ② 带着问题补理论 → ③ 用实战解决真问题）；语言支持 **中文 / English / Italiano**；合作方 **AMD University Program** |
+| 2 在线仿真首页 | 定位语「**让机器人，感知并行动**」「浏览器零配置玩仿真」；**起点分流：算法/AI 转身、硬件/控制转身、AMD/云计算**；统计 **7 款浏览器机器人 · 29 篇完整实战 · 0 配置上手体验**；G1 演示标注 **12-DoF 双足行走 + 0.55 m/s 侧向推撞恢复** |
+| 3 四栏目录 | 每栏的「适合什么时候看 / 核心内容 / 入口」三列表；理论基础被显式分成 **大脑（RL·VLA·World-Model）/ 小脑（控制器·运动规划）/ 感官（VLM·定位触觉·标定）/ 工程（仿真·ROS 2·机械结构·CAN & MCU）** 四象限 |
+| 4 精选实战九宫格 | 9 个 Demo 的技术要点；⭐ **多出一个正文没提的真机项目：`ReBot-Act`（真实机械臂方块抓取与放置）**；`Quaddle` 端到端导航标注 **10 GB 显存可复现**；`Flamingo` 用 Isaac Lab + PPO + **CaT Control** |
+
+**两个口径提醒**：
+- 「29 篇完整实战」是**全站**口径；「机械臂系列 11 个已上线」是**子类**口径 —— 不要混用。
+- `docs/foundations/hardware/` 目录**只有一个 `placeholder.md`**（6 KB）→ 硬件章节确实基本空缺，"7 款机器人 / 29 篇实战"的含金量主要在**仿真与教程**，不在硬件工程。
 
 ---
 
