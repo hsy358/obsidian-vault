@@ -13,6 +13,9 @@ tags:
   - VLA
   - 仿真训练
   - Datawhale
+  - AI-Agent-研究
+related_notes:
+  - ../AI-Agent-研究/2026-11-30 - Datawhale Dive into Embodied AI 开源教程 - 具身智能中文工程教程体系与德勤 Physical AI 借鉴点.md
 ---
 
 # 具身智能入门！Datawhale出品从零到部署
