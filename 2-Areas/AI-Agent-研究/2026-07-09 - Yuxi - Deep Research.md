@@ -9,6 +9,8 @@ language: Python (FastAPI) + Vue 3
 analyzed_date: 2026-07-09
 analyzer: 小助（何大人 7-9 晚授权"自己做主 + 自我提升"专项）
 tags: [agent-harness, knowledge-base, rag, knowledge-graph, langgraph, lightrag, mcp, fastapi, vue, milvus, neo4j, deepagents, multi-tenant, agents-md]
+related_notes:
+  - 2026-12-01 - Deep Agents 分析 - LangChain 官方生产级 Agent Harness 与德勤借鉴点.md
 purpose: 借鉴到股票推荐 / 持仓分析 / 自我提升框架
 ---
 
@@ -217,6 +219,13 @@ Yuxi 要求"需求/改动较大时在 `docs/vibe/` 建日期文档"——这对�
 | 测试有没有价值？ | ❌ 没有"什么情况下算推荐失败"的成功标准 |
 
 ## 六、Yuxi 与德勤项目的可能交集（不强挂钩，仅记录）
+
+> ⚠️ **2026-12-01 补充更正（重要）**：本篇把 Yuxi 记成了 LangGraph v1 + DeepAgents 的组合，但当时**没有认出 Deep Agents 就是 Yuxi 的 Agent 引擎本身**。
+> 2026-12-01 单独拆出了 Deep Agents 的源码级分析：**Yuxi 的 Context + Middleware + Toolkits + Backends 架构不变式，其实就是 Deep Agents 的设计语言**
+> （Yuxi 的代码目录 agents/{buildin,middlewares,toolkits,backends} 是照 Deep Agents 的骨架长的）。
+> 也就是说，本篇的「借鉴点 1（可插拔 Agent Harness 思路）」**实际上已经是 Deep Agents 的借鉴点**，只是当时没认出出处。
+> 详见：`2026-12-01 - Deep Agents 分析 - LangChain 官方生产级 Agent Harness 与德勤借鉴点.md`。
+> **Yuxi 现状（2026-12-01 核实）：⭐7,761 / fork 1,295 / MIT / 2026-11-30 仍推送 / 59 open issues。**
 
 > 何大人 7-8 明确："不要每个链接都和德勤挂钩"。仅记录可能的引用点，不预设结论。
 
