@@ -228,3 +228,39 @@ related_notes:
 > **「CAD 的 AI 能力在云，交付的确定性必须在本地。」**
 > ——存量工业软件的 AI（AutoCAD Smart Blocks / Markup Assist / Macro Advisor / Assistant）大量走厂商云，
 > 金融/政务客户的内网部署诉求，正是本地确定性内核（如 Rust/Apache-2.0 的 solidcore）的主战场。
+
+---
+
+### 附三·补：CAD Agent 项目 CadAgent（2026-12-04 晚追加）
+
+> 依据：`github.com/SSSSSia/CadAgent`（MIT / Python / ★10，2026-05-21 建仓）+ 公众号《AI Agent 开始画机械零件》(2026-09-26)，已逐文件核验。
+> 详见 → 《2-Areas/AI-Agent-研究/2026-12-04 - CadAgent（FreeCAD 插件）分析 - ReAct 循环 × 快照回滚 × 分级质量门禁与德勤内核的同构与分歧.md》
+
+**P0-11 补强（attempt 级 fencing 有了第二个独立证据）**
+CadAgent 的 ReAct 循环 = 同一任务的第 1/2/N 次尝试 → **不做 attempt 级 fencing，第 1 轮迟到的修正结果会覆盖第 2 轮进展，模型收到矛盾反馈 → 循环发散**。
+这不是我们想象的复杂度，是这类系统的共性。→ 缺口 A 从「理论该有」升级为「真实项目必备」。
+
+**P0-13：回滚做成执行器契约，不是内核异常处理**
+CadAgent 把撤销做成 Agent 可调用的工具 `undo_last`（描述原文：「Undo the last execute_code operation by **restoring the document snapshot**. Use when code produces incorrect geometry or causes errors.」）。
+→ `AgentCapabilities` 加 `supports_rollback`；能声明支持快照回滚的执行器，才可被编排器安排「生成→校验→回滚→重试」工作流。
+
+**P1-13：分级确定性校验器（补缺口 F）**
+`core/quality.py` 结构实测：
+- `QualityIssue{ code(NO_SOLID/MULTI_SOLID…), severity(fail|warn), message, suggestion }`
+- `QualityReport{ passed, severity(ok|warn|fail), issues[], summary }`
+- **两层设计**：纯分析层（吃 `ShapeInfo`）+ 宿主集成层（吃 FreeCAD Document，委托纯分析）→ **纯层不需要宿主即可单测**
+→ 德勤 `artifacts` 表加 `severity` + `issues[]`；**warn → 记事实不动手，fail → 拒收要求人工**（分级要能驱动调度，不只是展示）。
+
+**P1-14：交付物带 ADR（架构决策记录）**
+CadAgent `adr/0001-stdlib-loop-and-translations.md` 原文标题即结论：「标准库、循环与界面文案是分开的」，并写明**「这个决定约束了下面三件事」**。
+→ 德勤交付物加 `adr/000N-*.md`：**一个决定 → 约束了哪几件事**。这是「文档渐进式编号 000→008」的更严格版本。
+⚠️ CadAgent 只有 1 篇，**抄形式不抄数量**。
+
+**⚠️ 必须写进方案的路线分歧**
+CadAgent 用 `capture_view`（截图 + 视觉模型判断几何对不对）；AgentSCAD 明确「**由确定性代码校验，而不是问模型看起来对不对**」。
+→ **德勤立场**：内核**不做任何模型判断**，模型只能提供输入、不能出具结论；
+确定性校验器分级（ok/warn/fail）出具。客户会问「凭什么 AI 说通过就算通过」，方案必须能正面回答。
+
+**与德勤内核 v0.1 的同构（可直接引用）**
+CadAgent ADR 0001「跑在 FreeCAD 自带 Python → HTTP 用 urllib 不假设能装 requests；**AgentLoop 不碰界面 → 没有 Qt 也能跑 pytest**」
+≈ 德勤「Python 3.12 仅标准库零第三方依赖 + 内核不感知具体执行器 + 24 用例可无 GUI 跑完」。
