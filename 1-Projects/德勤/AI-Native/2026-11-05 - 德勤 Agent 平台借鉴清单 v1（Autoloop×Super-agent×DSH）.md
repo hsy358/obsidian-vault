@@ -193,3 +193,38 @@ related_notes:
 **一句话口径**：
 > 2026-11-05 修掉了**熔断计数错位**（链级熔断）；本次对标确认还需修掉**执行权归属错位**（attempt 级 fencing）。
 > 同一原则两面：**状态必须记住「谁还有资格更新我」，而不只是「我现在是什么」。**
+
+---
+
+## 附三：对标更新（2026-12-04 晚）—— CAD AI 生态与「门」式凭据隔离
+
+> 依据：公众号「壳子AI日记」《吃透这 10 个 CAD AI skill》(2026-12-03) + `github.com/earthtojake/text-to-cad`（★28,110 / MIT）实测核验。
+> 详见 → 《2-Areas/AI-Agent-研究/2026-12-04 - 10 个 CAD AI Skill 清单 + text-to-cad 多宿主中立路线与「门」式凭据隔离 - 德勤落点.md》
+
+**新增 P0-11：「门」式凭据隔离 —— 关掉 Super-agent 遗留四问之一**
+
+| 要素 | text-to-cad 的做法（SECURITY.md 原文实测） |
+|---|---|
+| 通道 | 常驻 daemon + **命名管道**（Windows 回环端口+文件 token），**只有该用户能打开** |
+| 位置 | `CAD_ENGINE_DIR` → `$XDG_RUNTIME_DIR` → 用户专属临时目录 → `/tmp/cad-<uid>`；**拒绝他人拥有/可写的目录** |
+| 沙箱边界 | **有意文档化**：「the boundary is your user account, not the sandbox」 |
+| 凭据 | 三形态同源一 token：① token 落只你可读文件，**URL 永不携带** ② 签名链接（带过期+签名） ③ Bearer 头（经门读取） |
+| 轮换 | `cad server --rotate-token` → **一次终止全部链接与会话** |
+| 监听 | viewer / MCP 端点**只听 `127.0.0.1:3245`** |
+
+> **德勤落点**：**执行器 = 一扇带身份的门；原始凭据永不进内核、永不进模型上下文。**
+> 一举解决三件事：① Super-agent 遗留四问之一 ② 客户安全评审「凭证怎么管」③ 基线 6「核心零出站」的落地形态。
+> ⚠️ **必须学它把沙箱边界写进文档**，否则安全评审会当漏洞看。
+
+**新增 P0-12：执行器能力一致性测评套件**
+用 `springcraft-ai/brep-conformance` 的契约（详见附二链接）：每个执行器一个 **pass-through adapter**，
+**内核没有的能力一律列为 unsupported**；**adapter 自身必须有独立测试**；**套件维护者审过的 commit 才算有效**。
+→ 让「厂商中立」从**接口形状中立**升级为**可测量的一致性**。
+
+**中立路线取舍（写进方案）**：A=统一接口+能力声明（德勤现状，安全评审友好）／B=多宿主适配目录（text-to-cad 的 8 个 `.xxx-plugin/`，覆盖快但被生态牵着走）
+→ **A 为主、B 为辅，并用 P0-12 的套件保证适配一致性。**
+
+**可直接进提案的一句话**：
+> **「CAD 的 AI 能力在云，交付的确定性必须在本地。」**
+> ——存量工业软件的 AI（AutoCAD Smart Blocks / Markup Assist / Macro Advisor / Assistant）大量走厂商云，
+> 金融/政务客户的内网部署诉求，正是本地确定性内核（如 Rust/Apache-2.0 的 solidcore）的主战场。
