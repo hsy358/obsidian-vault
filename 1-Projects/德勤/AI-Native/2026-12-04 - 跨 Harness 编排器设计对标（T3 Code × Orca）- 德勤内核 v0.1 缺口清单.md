@@ -289,6 +289,12 @@ producer 声明 `kind: "cad"`，consumer 声明 `requires: {"source":"cad"}`，�
 → 布尔只能答「能不能」，类型化能答「能不能接上我的产物」；布尔也表达不了「能回滚，但只能回滚到上一次快照」。
 → 三例交叉验证：DSH Capability Seam（结构）→ brep-conformance（一致性）→ Forma（类型化内容）。
 
+**第四例 + 最完整的一例（2026-12-06 追加）**：Pascal Editor 对 **106 个 MCP 工具逐个标注** `readOnlyHint` / `destructiveHint` / `openWorldHint`，且**每条注解都要写非空理由**（有 live `tools/list` 回归测试守住，仓库内 `plugin-evals/tool-annotation-justifications.json` 61 KB）。
+→ 升级建议：德勤 `AgentCapabilities` 改为「**逐操作的三元注解 + 书面理由**」，而非一张布尔字段表。
+→ ⚠️ 用 **MCP 标准字段名**（否则接 MCP 生态要翻译）。
+→ 附内核硬约束（Pascal 原文）：「the host still decides what it offers, but **never lets a key exceed its classes**」→ **凭据能力 ⊆ 操作类别要求**。
+→ 这比 Cua/Forma 的**进程级**档位精确一个数量级：一个执行器可同时暴露「只读 + 一个 write + 一个 act」，宿主只放行前两类。
+
 **与 DSH 的交叉验证**：借鉴清单 v1 的 P1-7「Capability Seam 三角色」是**结构**（加能力=设计三角色），
 本文的**可选成员声明**是**内容**（同结构下具体填什么）。两者同构，可合并成一份接口定义。
 

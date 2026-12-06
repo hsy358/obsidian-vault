@@ -1,6 +1,6 @@
 # Research/ Index
 
-> 由 `gen_index.py` 自动生成（29 条目）。OKF 规范渐进披露。
+> 由 `gen_index.py` 自动生成（30 条目）。OKF 规范渐进披露。
 
 
 ## AI-Native / R&D
@@ -32,6 +32,8 @@
 * [solidworks-automation-skill —— Agent 驱动桌面 CAD 自动化，与「工具成功 ≠ 任务成功」的验收范式](2026-12-03 - solidworks-automation-skill - Agent 驱动桌面 CAD 自动化与「工具成功≠任务成功」验收范式.md) — **MIT / ⭐2,945 / Python 84,845 行 / 2026-03-17 建仓 / 2026-12-03 仍推送**。让 Claude/Codex/Cursor 直接走 COM 驱动本机 SolidWorks（草图→拉伸→打孔→装配→GB/T 工程图→导 PDF），Skill / MCP / Tauri 桌面端**三入口共用一份能力清单**。⭐ 价值不在 CAD，在**「怎么证明 Agent 真做完了」的五件套**：① 能力分级（verified 8 / pilot 28 / not_implemented 1，缺能力返回结构化 `CAPABILITY_GAP` 交还 Agent）② 交付新鲜度门禁（worker 侧 SHA-256 基线取证，**执行器自报不能覆盖 worker 取证**；`producedThisRun` 三态 true/false/null→待复核；只改时间戳不通过）③ 验收量化到数值容差 + 公差来源 URL + **未确认清单 `unconfirmed` 单独列出** ④ 静默失败唯一判据（`extrude_cut()` 返回 None 不报错；**包围盒自检会把悬空草图算进去 → 假阳性**）⑤ 工具 schema 成本治理（66 工具 ≈ 23,404 token → discovery 模式只露 3 个检索入口）。作者主动交代边界：远端**无 CAD 真机证据**、本机通过 ≠ 跨机器通过、CI 通过 ≠ 治理闭环。⚠️ 仅 Windows + 正版 SolidWorks；2027 版 `verified_versions` 仍只有 2024/2026。✅ **MIT 许可**（与 HALO/DSH 的 Apple 专有、LobeHub 社区许可同类坑不同）→ 方法可借鉴、可商用。  `research-note · 2026-12-03`
 
 * [Forma —— Rust 无头 3D 引擎（1.7 MB），与德勤执行器契约 / 能力声明 / 产物 receipt 的落点](2026-12-06 - Forma - Rust 无头 3D 引擎（1.7MB）与德勤执行器契约 能力声明 产物 receipt 的落点.md) — **GPL-3.0-or-later**（🔴 主仓 copyleft → 只作独立进程试点，不链接进闭源交付物；同门 `hullyeah`/`caulker`/`jolteon`/`bonedry` 是 MIT-or-Apache 绿灯）/ Rust / ★9,936 / **2026-12-02 建仓**（4 天）。不是「又一个 CAD 工具」，而是**目前把「Agent 专用执行器契约」做得最完整的公开样本**：① **goal planner 三件套补缺口 A+D**（服务端 `revision` 拒绝陈旧写回 + 失败原子丢弃 + 产物 SHA-256 receipt）② **`kind`/`requires` 类型化能力声明补缺口 E**（比布尔堆强，第三例）③ **语义选择器**（`vertical`/`top_rim` 取代整数索引 → 执行器必须语义寻址）④ **O(1) Arc 指针快照 + 失败自动回滚**（回滚契约第二例，比 CadAgent 更轻）⑤ **校验通过 0 token**（零 ML lint，干净构建不烧上下文）⑥ **宿主固定权限档**（Cua 之后第二例 → 升为硬约束）⑦ **4 工具 / <800 token MCP 表面** vs solidworks 66 工具 23,404 token。⭐ **第三次印证「内核不做模型判断」**（几何不变量 + 零 ML 工艺检查）。⚠️ 不是 B-rep（`.step` faceted、无解析圆柱）→ 不能说「替代 solidcore」。  `research-note · 2026-12-06`
+
+* [Pascal Editor —— AI 原生建筑设计软件，与德勤执行器契约 / 能力声明 / 确定性验收的落点](2026-12-06 - Pascal Editor - AI 原生建筑设计软件与德勤执行器契约落点.md) — **MIT / TypeScript / ★26,016 / 建仓 2025-10-16**（14 个月，非新项目）。⭐ **本篇是「怎么让软件对 AI 友好」的可执行规范**，比几何含量更值钱：① **四段式架构不变量**（决定·Why·**Enforced**·Revisit）—— 德勤最缺 Enforced（机器强制手段），填不出就该降级为「约定」② ⭐⭐ **逐操作效果分级**（read/propose/write/simulate/act）+ **每条注解的书面理由**（106 个 MCP 工具逐个标注，用 MCP 标准字段名）→ 取代布尔能力堆；且「**凭据能力 ⊆ 操作类别**」③ **「工具成功≠任务完成」第三例**且写进 Skill 正文：成功判定必须由独立校验器出具 + 不支持的能力必须返回结构化 `not_implemented` ④ **CLI 优先 / MCP 分层**（编码 Agent 走 CLI，治理 Agent 走 MCP + scoped key，默认只露一打工具）⑤ **副本上算 → 过依赖检查 → 才落 live** + `effectIds` 重算同 id + **物理仿真中间态不回写事实库，只回写陈述**（E-020，对德勤 NemoClaw 直接可用）⑥ ⭐ **`VALIDATION.md` 诚实边界段**（「这不能证明什么」+ 精确哈希 + 安装/任务完成/上架是三件事）→ **交付物报告模板**。⚠️ skills 尚未在 ClawHub/OpenClaw 发布（等授权发布者接受 MIT-0 条款）→ 本机装不了；E-019~E-027 是**提案未批准**。  `research-note · 2026-12-06`
 
 ## OKF / 知识工程
 

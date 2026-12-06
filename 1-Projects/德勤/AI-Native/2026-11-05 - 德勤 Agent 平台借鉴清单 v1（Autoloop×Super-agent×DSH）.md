@@ -318,3 +318,63 @@ Forma 主仓 = **GPL-3.0-or-later**（copyleft）→ 🟡 黄灯：**只作独�
 **⚠️ 汇报口径（不能说的话）**
 不能说「Forma 是 solidcore 的替代」——Forma 是**多面体网格**内核，`.step` 是 faceted 平面面实体，**明确无解析圆柱/NURBS**，精度上限低于 B-rep。
 要说：「Forma 用网格精度换来了对 Agent 的确定性；我们在 B-rep 路线上**独立实现同样的一组契约能力**（语义选择器 / 事务快照 / 严格不变量 / 小表面预算 / 独立进程部署），而不是换几何内核。」
+
+---
+
+### 附五：Pascal Editor —— 「让软件对 AI 友好」的可执行规范（2026-12-06 追加）
+
+> 依据：`github.com/pascalorg/editor`（**MIT** / TypeScript / ★26,016 / 建仓 2025-10-16）+ 小红书《2.6 万 Star！AI 原生建筑设计软件来了》(2026-12-06, NOTE YANG)，已逐文件核验（README / DECISIONS.md / skills/*/SKILL.md / VALIDATION.md / packages/mcp 源码 / npm registry）。
+> 详见 → 《2-Areas/AI-Agent-研究/2026-12-06 - Pascal Editor - AI 原生建筑设计软件与德勤执行器契约落点.md》
+
+**P0-20：能力声明从「布尔堆」升级为「逐操作三元注解 + 书面理由」（补缺口 E，第三例且最完整）**
+Pascal 对 **106 个 MCP 工具逐个标注** `readOnlyHint` / `destructiveHint` / `openWorldHint`，且**每条注解都要写非空理由**（`plugin-evals/tool-annotation-justifications.json`，61 KB，有 live `tools/list` 回归测试守住）。
+实测分布：破坏性写 41 / 增量写 31 / 只读 27 / 破坏性+触达外部 3 / 只读+触达外部 2 / 写+触达外部 2。
+→ **德勤 `AgentCapabilities` 改为逐操作的三元注解 + 理由字段**；⚠️ **用 MCP 标准字段名**（否则接 MCP 生态要翻译）。
+→ 关键内核硬约束（原文）：「the host still decides what it offers, but **never lets a key exceed its classes**」→ **凭据能力 ⊆ 操作类别要求**。
+→ 这比 Cua/Forma 的**进程级**档位精确一个数量级：一个执行器可同时暴露「只读 + 一个 write + 一个 act」，宿主只放行前两类。
+
+**P0-21：架构不变量写成四段式，且 `Enforced` 必须填真实检查入口**
+Pascal `DECISIONS.md` 30 条，格式固定：**决定 · Why · Enforced（真实 lint 规则 / 测试文件 / CI 脚本） · Revisit（何时可重开）**。
+→ **德勤内核 v0.1 交付物应新增一份同款 `DECISIONS.md`**。
+→ **德勤最缺的是 `Enforced`**：我们「24 用例无 GUI 可跑」「仅标准库」等约束目前只在文档里，没有机器强制。
+→ 纪律：**填不出 Enforced 的条目，要么补强制，要么降级为「约定」而不是「不变量」**。
+→ Pascal 自己敢写 `Revisit: never`（E-001 依赖箭头 / E-003 旧场景永远能加载）→ 德勤的结论也该分层：哪些永不重开、哪些允许重开。
+
+**P0-22：验收链加两条硬规则（补缺口 F，第三例）**
+1. **成功判定必须由独立校验器出具**，不能由写操作自己的返回码出具（原文：「An HTTP success, a tool response with `isError: false`, or a non-empty scene ID **does not by itself prove the requested result**」）。→ 德勤 `artifacts.verified_by` **必须 ≠ 产出者**。
+2. **不支持的能力必须返回结构化 `not_implemented`**，不许静默降级、不许声称产物存在（原文点名 `export_glb` 在开源 headless MCP server 里就是 `not_implemented`）→ 德勤能力声明加 `implemented` / `status`。
+3. **未解决的问题要么修掉，要么明说**（"state them plainly"）→ `unconfirmed` 清单升为**必填字段**。
+4. 附带一条：**渲染图只是给人看的，尺寸和数量必须从确定性工具取**（原文：「`view_scene` returns **a picture, not measures**」）→ 同一族问题的另一个方向：防 Agent 拿截图当数据。
+
+**P1-20：CLI 优先 / MCP 分层（不默认所有 Agent 都走 MCP）**
+原文 E-028：**仓库里的编码 Agent → CLI + 随包文档 + 类型化调用**（它已有 shell 和文件，工具 schema 成本为 0）；**受治理的 Agent → MCP + scoped key + 无状态 + 句柄**；**冷门操作 → tool search**；两种表面的结果复用同一份 JSON，**一份 skill 服务两个表面**。
+→ 与 solidworks（66 工具 → 只露 3 个检索入口）、Forma（4 工具 723 token）同族解法，但 **Pascal 是唯一把「CLI 优先」说清并统一两种表面的**。
+→ 附带 E-029：**一个操作定义 → TS 调用 / CLI / MCP / HTTP+OpenAPI / 文档页 五表面自动生成**，杜绝漂移。
+
+**P1-21：副本上算 + 记录与运行时分层（补德勤 Physical AI）**
+- **E-018**：Agent 操作可在**脱离编辑器的场景副本**上计算，结果一致；`effectIds` 让**重算产生同样的 id**；`queryNodes` 精确记录依赖；补丁**只经 `applyPatchWithDependencies` 检查后**才进 live scene。
+  → **attempt fencing 的第四种实现**（不是比 attempt_id，而是「先隔离算 → 过依赖检查 → 才落 live」）；→ 确定性重放（缺口 F 的 receipt 多了绑定对象）。
+- **E-020（提案，未批准）**：**文档是权威记录，运行时世界是编译后即弃的派生物**；仿真中机器人发现门太窄 → **只回写陈述（statement），不改门**；**机器人位姿/遥测永不进场景 JSON**。
+  → ⭐ **这条直接解决德勤 Physical AI 的老争议**：「仿真跑出来的中间态要不要进项目档案」→ **不进，只回写可举证陈述**。与 HALO「训练数据不进交付物」、DSH context steward 同族。
+
+**P1-22：交付物报告加「这不能证明什么」段（⭐ 最易学、马上能用）**
+Pascal `skills/VALIDATION.md` 每个 bundle 一节，固定写法：① 候选/已发布/未做三种状态用不同动词 ② 实际跑了哪些检查（命令 + 断言数）③ **每条结论后跟一句「这不能证明什么」**（"…do not establish submission, review, approval, or listing…; external installation; a new native task cohort; adoption; or retention."）④ 发布物带精确 commit sha + 文件 SHA-256 ⑤ **「包安装 / 任务完成 / 上架是三件不同的事」**。
+→ 德勤交付说明现在容易滑向「做了 X，效果是 Y」；**主动划定边界比被追问才划界更可信**，客户安全评审尤其如此。
+→ 附带：skill metadata 加 `source-reviewed`（来源审查日期）+ `native-host-validation`（本机验证程度，如 `package-checks-only`）两字段，**每份 skill 自己声明验证到哪一步**。
+
+**P1-23：插件自带 Agent 工具，契约与授权分离（补缺口 E）**
+原文 E-016：插件的工具契约（zod only、**随插件版本**）与纯操作分开导出，**一个契约服务两个表面**；**「Contract annotations are hints: the host decides which tools are offered, to whom, and with what authority」**。
+→ **能力声明 ≠ 授权**，两者分离——正好治我们「布尔能力堆 vs 权限档」混在一起的病。
+→ 附「契约层不许依赖实现」（`contracts-purity.test.ts` 强制）→ 德勤执行器接口定义照此。
+
+**⭐ 第四次印证「内核不做模型判断」**
+`verify_scene`（schema 有效性 + 场景实际问题）由确定性代码出具；渲染图明确「不是测量值」；`view_scene` 只给图、尺寸数量必须走工具。→ 与 AgentSCAD / CadAgent 分歧线 / Forma / Pascal 同阵营。
+
+**⚠️ 许可（已进红线表）**
+`pascalorg/editor` = **MIT ✅**；`kruschdev/pascal-plugin-furnishings` = **MIT ✅**（但作者 ≠ 主仓作者，是两个主体，依赖前分开评估）；`kruschdev/pascal-mep-kernel` = MIT ✅。
+⚠️ **新增红线口径：「仓库许可 ≠ 发布渠道条款」**——主仓是 MIT，但它的 skills 发到 ClawHub 要接受 **MIT-0** 发布条款（README 原文：「Not published; waiting on an authorized publisher accepting the MIT-0 terms」）→ **MIT ≠ MIT-0**，用 ClawHub / OpenClaw / npm 分发时条款要单独看。
+
+**⚠️ 汇报口径（不能说的话）**
+- 不能说「Pascal 的 E-019~E-027 是已有能力」——原文明确标 **"awaiting owner approval" / "proposed default"**，是提案。
+- 不能说「已装上 OpenClaw skill」——**skills 尚未在 ClawHub / OpenClaw 发布**（等授权发布者接受 MIT-0 条款），本机 `openclaw skills install @pascalorg/pascal-3d` 目前装不了。
+- 帖子数字纠正：Furnishings 最新是 **v0.3.0**（帖子写 v0.2.0）；「86 个模型」README 是 86 但**仓库 description 写 83**（官方自己不一致，用 README 口径并注明）。
