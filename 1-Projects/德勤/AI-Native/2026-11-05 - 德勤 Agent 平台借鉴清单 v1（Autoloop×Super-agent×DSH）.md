@@ -264,3 +264,57 @@ CadAgent 用 `capture_view`（截图 + 视觉模型判断几何对不对）；Ag
 **与德勤内核 v0.1 的同构（可直接引用）**
 CadAgent ADR 0001「跑在 FreeCAD 自带 Python → HTTP 用 urllib 不假设能装 requests；**AgentLoop 不碰界面 → 没有 Qt 也能跑 pytest**」
 ≈ 德勤「Python 3.12 仅标准库零第三方依赖 + 内核不感知具体执行器 + 24 用例可无 GUI 跑完」。
+
+---
+
+### 附四：Forma（Rust 无头 3D 引擎）补强（2026-12-06 追加）
+
+> 依据：`github.com/wrong-nebula/forma`（**GPL-3.0-or-later** / Rust / ★9,936 / 2026-12-02 建仓）+ 公众号《仅仅 1.7 MB，狂揽 8.2K Star》(2026-12-05)，已逐文件核验（README / LICENSE / Cargo.toml / architecture.md / why-forma.md / goal-planner README）。
+> 详见 → 《2-Areas/AI-Agent-研究/2026-12-06 - Forma - Rust 无头 3D 引擎（1.7MB）与德勤执行器契约 能力声明 产物 receipt 的落点.md》
+
+**P0-15：attempt fencing 的服务端侧三件套（补缺口 A + D）**
+Forma 的 goal planner 给出比我们自己设计的更完整的一组：
+1. **服务端 revision 比对拒绝陈旧写回**（客户端须带 `revision`，不一致就拒）→ 缺口 A 的服务端等价物（比 attempt id 更轻）
+2. **失败原子丢弃**（staged outputs / definitions / cache updates 全部回退）→ 失败不留半成品
+3. **产物 SHA-256 receipt**（`ran` + 绝对路径 + 摘要）→ 缺口 F `artifacts` 表字段来源
+
+> ⚠️ **三者必须一起上**：单独 CAS 不够（仍留半成品）；单独回滚不够（仍会被陈旧写回覆盖）。
+
+**P0-16：能力声明从「布尔堆」升级为「类型化产物契约」（补缺口 E）**
+Forma 的 `kind` / `requires`：producer 声明 `kind: "cad"`，consumer 声明 `requires: {"source":"cad"}` → 编排器自动匹配。
+→ 德勤 `AgentCapabilities` 改为：`produces: [...]` + `consumes: [...]` + `rollback: <粒度/边界>`。
+→ 布尔只能答「能不能」，类型化能答「能不能接上我的产物」；布尔也表达不了「能回滚但只能回滚到上一次快照」。
+
+**P1-15：执行器必须提供语义寻址（通用原则，对所有执行器成立）**
+Forma 用 `vertical` / `top_rim` / `outer_rim` 取代整数顶点索引。
+> **凡是让模型「按编号/按顺序/按路径」操作的东西，迟早会因上游变化而指向错误对象。**
+> 执行器契约必须提供 by-role / by-relation / by-predicate 寻址。对 Excel 单元格、CAD 面、流程节点、代码符号一律适用。
+
+**P1-16：校验器「通过时 0 token」（成本硬规则）**
+Forma 的 `lint` / `--critique` / `inspect({lint:true})` 是**零 ML 权重**的确定性工艺检查（装配体接触图 INTERSECTING/CONTACT/NEAR_GAP/DISJOINT），**干净构建额外发 0 个 token**。
+→ 接上 CadAgent 的 `QualityIssue{severity}` 形态：成功路径不吐详情，失败路径给结构化 issue。**99% 的调用是通过，通过路径不该烧上下文。**
+
+**P1-17：回滚做成执行器契约的第二个证据（且更优）**
+CadAgent = 文档级快照 + 模型主动调 `undo_last`；Forma = **O(1) Arc 指针快照 + 失败自动回滚**（部件级，不需要模型记得调）。
+→ 口径升级：回滚成本要 O(1)、粒度要部件级、失败要自动触发。
+⚠️ 但要记下取舍：**Forma 回滚的是几何，不是已花的 token** → 德勤若要管成本，回滚契约要再叠一层成本账。
+
+**P1-18：权限档由宿主在启动时固定（升为硬约束）**
+Cua（`standard`/`bounded`/`unrestricted`）+ Forma（CLI `allow_fs_import=true` / `max_statements=4096` vs `forma-server` `false` / `1024` / 16 MiB / 15s 超时 / `catch_unwind`）——**两个独立项目连续出现同一模式**。
+→ 德勤：执行器内核不自带安全策略，**安全档由宿主在启动时钉死**，且档位差异是显式契约，不是隐含默认值。
+
+**P1-19：任何有副作用的编排动作必须支持 `plan_only` 预演**
+Forma 的 `plan_only: true`：不碰状态、不改 revision，只回答「这个目标能否满足、要跑哪几个生产者」。
+
+**⭐ 第三次印证「内核不做模型判断」**
+Forma 全程零模型判断（几何不变量 + 零 ML lint + 确定性 features 抽取）→ 与 AgentSCAD、CadAgent 分歧线同一阵营。
+→ 德勤立场：**内核不做任何模型判断，模型只能提供输入、不能出具结论**。已有 3 个独立项目佐证，可正面回答客户「凭什么 AI 说通过就算通过」。
+
+**⚠️ 许可红线（新增）**
+Forma 主仓 = **GPL-3.0-or-later**（copyleft）→ 🟡 黄灯：**只作独立进程调用**，不链接进闭源内核、不改造后闭源分发。同门 `hullyeah`/`caulker`（MIT-or-Apache 双许可）、`jolteon`/`bonedry`（MIT）为绿灯。
+→ **选型纪律新增一条：同一作者/同一技术栈的多个仓库，许可可以完全不同 → 必须逐仓库查，不能按作者打包判断。**
+（已同步进《6-System/standards/2026-12-04 - 开源许可红线查表》）
+
+**⚠️ 汇报口径（不能说的话）**
+不能说「Forma 是 solidcore 的替代」——Forma 是**多面体网格**内核，`.step` 是 faceted 平面面实体，**明确无解析圆柱/NURBS**，精度上限低于 B-rep。
+要说：「Forma 用网格精度换来了对 Agent 的确定性；我们在 B-rep 路线上**独立实现同样的一组契约能力**（语义选择器 / 事务快照 / 严格不变量 / 小表面预算 / 独立进程部署），而不是换几何内核。」

@@ -187,6 +187,12 @@ v0.1 已经踩过一次「链级 vs 轮次级」的坑（2026-11-05 缺陷 1）�
 
 **新增验收用例**：`test_late_attempt_result_does_not_overwrite` —— A1 结果在 A2 之后到达，断言 A2 的 state/result 不变。
 
+**第三例证据（2026-12-06 追加）**：Forma 的 goal planner 给出**服务端侧**的等价三件套（详见《2026-12-06 - Forma ... 落点》）：
+1. **服务端 `revision` 比对拒绝陈旧写回**（客户端须带上次看到的 `revision`，不一致即拒）——比 `attempt_id` 更轻的等价实现；
+2. **失败原子丢弃**（staged outputs / definitions / cache updates 全退）——补上「不回滚也会留半成品」的漏洞；
+3. **产物 SHA-256 receipt**（`ran` + 绝对路径 + 摘要）。
+> ⚠️ 三者**必须一起上**：单独 CAS 不够（仍留半成品）；单独回滚不够（仍会被陈旧写回覆盖）。
+
 ---
 
 ### 缺口 B｜`running` 态永不回收 + 进程存活维度缺失 ★★★★★ P0
@@ -276,6 +282,12 @@ class AgentCapabilities:
 ```
 > 这样"上层知道哪里不能做，才有机会选择别的路径"（文章原话）——
 > 例如不支持 `can_steer_active_turn` 的执行器，就**安排到下一轮**而不是假装能中途插话。
+
+**第三例证据 + 升级建议（2026-12-06 追加）**：Forma 的 goal planner 用的是**类型化依赖声明**，不是布尔堆：
+producer 声明 `kind: "cad"`，consumer 声明 `requires: {"source":"cad"}`，编排器自动匹配。
+→ **布尔堆 → 类型化产物契约**：`produces: [...]` + `consumes: [...]` + `rollback: <粒度/边界>`。
+→ 布尔只能答「能不能」，类型化能答「能不能接上我的产物」；布尔也表达不了「能回滚，但只能回滚到上一次快照」。
+→ 三例交叉验证：DSH Capability Seam（结构）→ brep-conformance（一致性）→ Forma（类型化内容）。
 
 **与 DSH 的交叉验证**：借鉴清单 v1 的 P1-7「Capability Seam 三角色」是**结构**（加能力=设计三角色），
 本文的**可选成员声明**是**内容**（同结构下具体填什么）。两者同构，可合并成一份接口定义。
