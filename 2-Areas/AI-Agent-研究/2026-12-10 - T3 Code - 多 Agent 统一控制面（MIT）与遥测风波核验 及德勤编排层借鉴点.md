@@ -16,6 +16,7 @@ tags:
 status: 已核验（GitHub API + README + FAQ + docs/user/telemetry.md + docs/internals/08_product-analytics.md + docs/user/subagents.md + docs/user/outside-agents.md + 源码 Identify.ts / telemetryId.ts / AnalyticsService.ts + settingsSearch.ts + 争议方 PR/Issue 记录）
 related_notes:
   - 2026-10-02 - T3Code 远程Agent控制面.md
+  - /root/vault/2-Areas/公众号文章/2026-12-03 - 拆开 T3 Code 和 Orca：跨 Harness 多 Agent 编排器怎么设计？.md
   - 2026-10-28 - DeepSeek Harness + DS Bot - 架构分析与德勤项目借鉴点.md
   - 2026-11-22 - LobeHub × DeepSeek Harness（super-agent）- 组织级 Agent 路线对比与德勤项目借鉴点.md
   - 2026-12-01 - Deep Agents 分析 - LangChain 官方生产级 Agent Harness 与德勤借鉴点.md
