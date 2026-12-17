@@ -90,17 +90,39 @@ Planner → Safety gate 边标注 `each line as it is written`；Executor → �
 
 ## 事实核对与口径纪律
 
+> 下表已于 **2026-12-17** 用 web 检索独立核实（见下方「独立核实」节），公众号口径与官方口径有出入的已标注。
+
 | 项 | 值 | 来源 | 状态 |
 |---|---|---|---|
-| 项目主页 | `freefall.run` | 图 4 | ✅ 官网截图可见 |
-| GitHub 地址 | `github.com/walidboulanou…`（截断） | 图 2 | ⚠️ **完整仓库路径未确认**，引用前须自查 |
-| Star 数 | 正文"一天多 7500 多星" / 官网"7.8k" | 正文 + 图 4 | ✅ 两处一致 |
+| 项目主页 | `freefall.run` | 图 4 | ✅ |
+| GitHub 仓库 | **`github.com/walidboulanouar/freefall`** | 独立核实（GitHub API / README） | ✅ **已确认**（图 2 的链接被截断） |
+| 许可证 | **MIT** | 独立核实（仓库 LICENSE / README） | ✅ **可商用** |
+| Star 数 | 正文"一天多 7500 多星"；官网截图"7.8k"；但**官方站自述"首日 1,200+ stars、190+ forks"** | 正文 + 图 4 + 官方站 | ⚠️ **数字打架**："一天多 7500 星"与官方"首日 1,200+"不符，**引用用官方口径 1,200+/首日**，别用 7500 |
 | 开发者 | Walid Boulanouar（法国），账号 `@WalidBou7` | 正文 + 图 2 | ✅ |
-| 复刻路径 | 开正版 Skydive 抓包 + 让 Skydive 自己驱动模型写代码，30 分钟出雏形 | 正文 | ✅ 自述，未独立验证 |
-| 模型 | "Any model"；图 2 提到 Astra 6.3 / Fable 5.2；图 4 面板显示 `Screen — Anthropic` | 图 2 / 图 4 | ⚠️ **模型名系图内 OCR，可能有误**，须以仓库 README 为准 |
-| 平台 | 仅 Mac 版，Windows 开发中 | 正文 | ✅ 自述 |
-| Skydive | OpenAI 桌面 Agent，最低 100 美元/月、仅限 OpenAI 自家模型 | 正文 | ⚠️ 二手转述，须查 OpenAI 官方发布页 |
-| 许可证 | — | — | ❌ **图中未见**，须查仓库 LICENSE |
+| 复刻路径 | 开正版 Skydive 抓包 + 让 Skydive 自己驱动模型写代码，30 分钟出雏形 | 正文 + 官方站 | ✅ 官方站自述一致 |
+| 平台 | macOS 14+ 且需 Apple silicon；**Windows / Linux 为 preview**（CI 有构建与测试，仍需真机验证） | 官方站 / Releases | ✅ 官方口径比公众号更细 |
+| 支持模型 | OpenAI / Anthropic / Google Gemini / OpenRouter / **本地（Ollama、LM Studio）** | README / 官方站 | ✅（"Any model"） |
+| 图 2 的模型名 | "Astra 6.3" / "Fable 5.2" | 图 2 OCR | ⚠️ **图内 OCR，可能误读**，官方只列上述 6 类，不以此二名为准 |
+| Skydive | OpenAI 桌面 Agent，最低 100 美元/月、仅限 OpenAI 自家模型 | 正文 | ⚠️ 二手转述，**未独立核实**，须查 OpenAI 官方发布页 |
+| MCP | 内置 **MCP server** | 官方站 | ✅（公众号正文未提，图 5 亦未提） |
+| 签名 | macOS app **未做 Developer ID 签名 / 未公证**，首次打开需手动"仍要打开"；有一行安装器可跳过 | Releases | ✅（官方已知限制） |
+
+## 独立核实（2026-12-17 web 检索）
+
+- 仓库：`github.com/walidboulanouar/freefall`，**MIT**，v0.2.0（首版 v0.1.0 提交信息「open-source, model-agnostic voice and screen agent for macOS」）
+- 安装（README）：`git clone https://github.com/walidboulanouar/freefall` → `python3 -m venv .venv` → `pip install -e ".[dev]"`；带麦克风加 `".[dev,voice]"`；需 macOS + Python 3.11+
+- 官方站「Since launch（截至 2026-12-15）」：1,200+ stars / 190+ forks / 50+ PR / X 上发布贴 33 万+ 浏览；建于发布之夜约 30 分钟
+- 官方站自述定位："**Talk, it clicks.**"，Mac 上运行，Windows 与 Linux preview
+- 官方站明确的安全口径：**「enforces a confirmation before sending, deleting, buying or paying in code on your Mac」**（在你自己 Mac 的代码里强制确认，非靠模型自觉）
+- 隐私口径：截图与音频可指向本地服务器（planner + decider 指向本地），用云厂商则数据出本机
+
+## 对照：Skydive 与替代品（官方站对比表，2026-12-15）
+
+| | Freefall | OpenAI Skydive | Opensky | Clicky | Claude Computer Use | Gemini Agent |
+|---|---|---|---|---|---|---|
+| 在你的应用里动作 | 是（点击/输入/滚动） | 是 | 是 | 否（只指不点） | 你自己搭 Agent | 云 VM 里的网页任务 |
+| 开源 | 是（MIT） | 否 | 是（MIT） | 是（快照版） | 否 | 否 |
+| 可换模型 | 是 | 否 | — | — | — | — |
 
 ## 值得记的三点（可复用设计）
 
