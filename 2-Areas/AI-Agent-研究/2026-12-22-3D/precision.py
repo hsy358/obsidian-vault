@@ -2,7 +2,7 @@ import math,time,statistics,sys,json,glob
 from pathlib import Path
 timer=time.perf_counter
 if sys.argv[1]=='cad':
- import cadquery as cq
+ import cadquery as cq; from OCP.BRepAdaptor import BRepAdaptor_Surface
  for r in [45,46]:
   times=[]
   for _ in range(11):
@@ -14,7 +14,7 @@ if sys.argv[1]=='cad':
   ring.val().exportStep('2026-12-22_step_R2cq%d.step'%r)
  for path in glob.glob('*R2*.step'):
   a=cq.importers.importStep(path).val()
-  print(path,a.isValid(),a.Volume(),a.BoundingBox().xlen,sorted(set(round(f._geomAdaptor().Radius(),9) for f in a.Faces() if f.geomType()=='CYLINDER')))
+  print(path,a.isValid(),a.Volume(),a.BoundingBox().xlen,sorted(list(round(BRepAdaptor_Surface(f.wrapped).Cylinder().Radius(),9) for f in a.Faces() if f.geomType()=='CYLINDER')))
  quit()
 import manifold3d as m,tiktoken,numpy as np
 from PIL import Image
