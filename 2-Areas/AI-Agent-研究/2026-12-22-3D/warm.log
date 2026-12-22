@@ -1,0 +1,10 @@
+D:\Obsidian\MyVault\2-Areas\AI-Agent-�о�\2026-12-22-3D\eewarm.py:78: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat=bpy.data.materials.new(c);mat.use_nodes=True
+D:\Obsidian\MyVault\2-Areas\AI-Agent-�о�\2026-12-22-3D\eewarm.py:86: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat=bpy.data.materials.new('glass');mat.use_nodes=True
+00:01.609  gpu.vulkan       | WARNING Installed driver for device [Intel(R) UHD Graphics] has known issues and will not be used. Updating driver might improve compatibility.
+00:01.609  gpu.vulkan       | ERROR No Vulkan device found that meets the minimum requirements. Updating GPU driver can improve compatibility.
+00:47.125  render           | Saved: 'D:\Obsidian\MyVault\2-Areas\AI-Agent-研究\2026-12-22-3D\2026-12-22_png_R2Warm16.png'
+EEVEE (5, 3, 1) 45.592482400000335
+warm 0 2.8267393999994965
+warm 1 2.4477850000002945
