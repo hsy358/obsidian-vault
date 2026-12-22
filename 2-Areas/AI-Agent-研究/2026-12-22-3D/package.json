@@ -1,1 +1,1 @@
-{"private":true,"dependencies":{"@jscad/modeling":"^2.13.0","babylonjs":"^9.40.0","playwright-core":"^1.66.1","three":"^0.188.0"}}
+{"private":true,"dependencies":{"@jscad/modeling":"^2.13.0","@voyager-so/vork":"^0.9.4","babylonjs":"^9.40.0","playwright-core":"^1.66.1","sculta-3d":"^0.4.7","three":"^0.188.0"}}

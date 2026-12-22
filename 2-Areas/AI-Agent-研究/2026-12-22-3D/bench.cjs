@@ -13,9 +13,9 @@ try{
 for(let three of [true,false]){
 let page=await browser.newPage()
 if(three){
-let core=await page.evaluate(s=>URL.createObjectURL(new Blob([s],{type:'text/javascript'})),fs.readFileSync('node_modules/three/build/three.core.js','utf8'))
-await page.evaluate(async s=>window.T=await import(URL.createObjectURL(new Blob([s],{type:'text/javascript'}))).then(m=>{window.lib=m;return true}),fs.readFileSync('node_modules/three/build/three.module.js','utf8').replaceAll('./three.core.js',core))
-}else await page.addScriptTag({path:'node_modules/babylonjs/babylon.js'})
+let core=await page.evaluate(s=>URL.createObjectURL(new Blob([s],{type:'text/javascript'})),fs.readFileSync('D:/Obsidian/EngineLab-20261222/node_modules/three/build/three.core.js','utf8'))
+await page.evaluate(async s=>window.T=await import(URL.createObjectURL(new Blob([s],{type:'text/javascript'}))).then(m=>{window.lib=m;return true}),fs.readFileSync('D:/Obsidian/EngineLab-20261222/node_modules/three/build/three.module.js','utf8').replaceAll('./three.core.js',core))
+}else await page.addScriptTag({path:'D:/Obsidian/EngineLab-20261222/node_modules/babylonjs/babylon.js'})
 let [gpu,ts,png]=await page.evaluate(({three,mesh})=>{
 let canvas=document.createElement('canvas');canvas.width=canvas.height=480;document.body.append(canvas)
 let draw,gl=canvas.getContext('webgl2',{antialias:true,preserveDrawingBuffer:true})
@@ -40,4 +40,7 @@ let ext=gl.getExtension('WEBGL_debug_renderer_info'),a=[]
 return (async()=>{for(let i=-6;i<30;i++){if(i<0)await new Promise(r=>setTimeout(r,150));let t=performance.now();draw(i);gl.readPixels(240,240,1,1,gl.RGBA,gl.UNSIGNED_BYTE,new Uint8Array(4));if(i>=0)a.push(performance.now()-t)}
 draw(0);return [ext&&gl.getParameter(ext.UNMASKED_RENDERER_WEBGL),a,canvas.toDataURL()]})()
 },{three,mesh})
-console.log(three,gpu,med(ts),ts[28]);fs.writeFileSync('2026-12-22_png_'+(th
+console.log(three,gpu,med(ts),ts[28]);fs.writeFileSync('2026-12-22_png_'+(three?'Three':'Babylon')+'.png',Buffer.from(png.split(',')[1],'base64'));await page.close()
+}
+}finally{await browser.close()}
+})()

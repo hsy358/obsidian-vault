@@ -79,4 +79,4 @@ else:
  bpy.ops.object.camera_add(location=eye);cam=sc.camera=bpy.context.object;cam.data.angle=math.radians(32)
  cam.rotation_euler=(mathutils.Vector(target)-cam.location).to_track_quat('-Z','Y').to_euler()
  sc.render.filepath=os.path.abspath('2026-12-22_png_Cycles.png')
- t=now();bpy.ops.render.render(write_still=True);print('Cycles',bpy.app.ve
+ t=now();bpy.ops.render.render(write_still=True);print('Cycles',bpy.app.version,now()-t)
