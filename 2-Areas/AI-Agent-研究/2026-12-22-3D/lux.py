@@ -1,0 +1,30 @@
+import pyluxcore as l,json,time
+l.Init(lambda s:None)
+scene=l.Scene()
+p=l.Properties()
+def put(k,v):p.Set(l.Property(k,v if isinstance(v,list) else [v]))
+put('scene.camera.type','perspective')
+put('scene.camera.lookat.orig',[3.,-6.,1.45])
+put('scene.camera.lookat.target',[0.,0.,-.34])
+put('scene.camera.up',[0.,0.,1.])
+put('scene.camera.fieldofview',32.)
+for i,(c,v,f) in enumerate(json.load(open('mesh.json'))):
+ n='m'+str(i)
+ scene.DefineMesh(n,[tuple(x) for x in v],[tuple(x) for x in f],None,None,None,None)
+ put('scene.materials.'+n+'.type','matte')
+ put('scene.materials.'+n+'.kd',[(x/255)**2.2 for x in bytes.fromhex(c)])
+ put('scene.objects.'+n+'.shape',n)
+ put('scene.objects.'+n+'.material',n)
+for i,(pos,e) in enumerate([([-3.,-4.,4.],700),([2.,1.,3.],450),([3.,-3.,-1.],170)]):
+ k='scene.lights.l'+str(i)+'.'
+ put(k+'type','point');put(k+'position',pos);put(k+'color',[e/12.566]*3)
+scene.Parse(p)
+p=l.Properties()
+for k,v in {'renderengine.type':'PATHCPU','sampler.type':'SOBOL','film.width':640,'film.height':640,'batch.haltspp':16,'film.outputs.0.type':'RGB_IMAGEPIPELINE','film.outputs.0.filename':'2026-12-22_png_R2Lux.png'}.items():put(k,v)
+cfg=l.RenderConfig(p,scene)
+r=l.RenderSession(cfg)
+t=time.perf_counter();r.Start()
+while not r.HasDone() and time.perf_counter()-t<80:
+ time.sleep(.1);r.UpdateStats()
+print(r.HasDone(),time.perf_counter()-t,r.GetStats().Get('stats.renderengine.pass').GetInt())
+r.GetFilm().SaveOutputs();r.Stop()

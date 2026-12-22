@@ -1,0 +1,4 @@
+OK [98.24ms] parts=1 unit=mm
+- ring: V=384 F=768 WT=ok NM=0 B=0 g=1 vol=98889.531 bbox=[-60.00,-60.00,-10.00]..[60.00,60.00,10.00] size=[120.00,120.00,20.00]
+  tags: bottom(192) side(384) top(192)
+diff: +ring (vol=98889.531)
