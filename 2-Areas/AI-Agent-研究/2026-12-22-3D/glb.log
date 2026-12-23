@@ -1,4 +1,0 @@
-OK [83.20ms] parts=1 unit=mm
-- ring: V=640 F=960 WT=ok NM=0 B=0 g=5 vol=97328.809 bbox=[-60.00,-60.00,-10.00]..[60.00,60.00,10.00] size=[120.00,120.00,20.00]
-  tags: bore(104) bottom(248) side(360) top(248)
-diff: +ring (vol=97328.809)

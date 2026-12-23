@@ -1,6 +1,0 @@
-D:\Obsidian\MyVault\2-Areas\AI-Agent-�о�\2026-12-22-3D\denoise.py:78: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
-  mat=bpy.data.materials.new(c);mat.use_nodes=True
-D:\Obsidian\MyVault\2-Areas\AI-Agent-�о�\2026-12-22-3D\denoise.py:86: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
-  mat=bpy.data.materials.new('glass');mat.use_nodes=True
-00:25.812  render           | Saved: 'D:\Obsidian\MyVault\2-Areas\AI-Agent-研究\2026-12-22-3D\2026-12-22_png_R2Denoise64.png'
-Cycles (5, 3, 1) 24.603232299999945

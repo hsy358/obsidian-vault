@@ -1,6 +1,0 @@
-[0s] Render: loading scene
-Skipping GPU Intel(R) UHD Graphics: Adapter Intel(R) UHD Graphics (Vulkan) is missing required features Features { features_wgpu: FeaturesWGPU(EXPERIMENTAL_RAY_QUERY), features_webgpu: FeaturesWebGPU(0x0) }.
-[0s] Render: preparing scene, shaders and encoder; failed
-Error: setup failure: No supported ray-tracing GPU. For slow CPU rendering, install a Vulkan loader and a recent Mesa lavapipe Vulkan driver (with its ICD manifest), then set VORK_GPU=cpu (or --gpu cpu). Windows CPU rendering has not been qualified.: No eligible adapter: Intel(R) UHD Graphics: Adapter Intel(R) UHD Graphics (Vulkan) is missing required features Features { features_wgpu: FeaturesWGPU(EXPERIMENTAL_RAY_QUERY), features_webgpu: FeaturesWebGPU(0x0) }.
-You can render with vork in the cloud at https://voyager.so/cloud/vork.
-Run `vork setup` for this machine’s GPU and tools report.

@@ -1,1 +1,0 @@
-ring = cyl(0.6,0.2,segs=96) | cut(cyl(0.45,0.4,segs=96))
