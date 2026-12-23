@@ -7,6 +7,8 @@ project_page: "https://google.github.io/GNM/"
 tech_report: "https://arxiv.org/abs/2607.23687"
 license: "Apache-2.0"
 tags: [GNM, Google, 3DMM, 参数化人体模型, 数字人, 虚拟化身, OpenXR, 形变模型, 模型卡, 德勤落点]
+superseded_by: "2026-12-23 - GNM 更新（Google）- GNM Body (Preview) 已上线（37,105 顶点 × 352 身份维 × 195 DoF）+ 热度翻倍 + 量化口径补齐（FLAME 0.748 vs 0.971 mm）与德勤落点修订.md"
+revision_note: "⚠️ 本篇写于 2026-12-21 当天，**漏掉了同日发布的 GNM Body (Preview)**（仓库 README News 第一条）。「GNM 只管头，身体要另找」这一判断已在 [[2026-12-23 - GNM 更新（Google）…]] 中修订为「全身 + 手 + 头 + 表情在同一 rig 里（37,105 顶点单一拓扑 / 352 身份维 / 383 表情维 / 195 DoF / 纯线性可微分）」；FLAME 对照的原始数字（held-out 15,000 scans：GNM 0.748mm vs FLAME 0.971mm）与 FLAME **非商用**许可也记在更新篇里。引用本篇时请优先用更新篇。"
 ---
 
 # GNM（Google）—— 生成式人体参数化模型生态
