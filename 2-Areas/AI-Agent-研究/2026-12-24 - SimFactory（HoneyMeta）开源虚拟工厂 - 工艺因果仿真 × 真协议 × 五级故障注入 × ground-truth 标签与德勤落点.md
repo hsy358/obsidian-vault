@@ -229,6 +229,102 @@ S7、Modbus TCP/RTU、OPC UA、MQTT、Mitsubishi SLMP、Omron FINS、HTTP/JSON�
 
 ---
 
+---
+
+## 9. ⭐⭐⭐ 本地实测（2026-12-24 自建环境，**C1 / C3 / C6 从推断升级为实测**）
+
+### 9.1 怎么跑起来的（**没走官方 Docker 路径**）
+
+- 本机磁盘只剩 **2.4 GB（96% 占用）**，且 `ghcr.io` 拉镜像实测极慢（15 分钟无有效进度）→ **放弃 `docker compose up`**，改走源码手工装：
+  ```bash
+  curl -L -o sf.tar.gz https://codeload.github.com/HoneyMeta/SimFactory/tar.gz/refs/heads/main   # github.com 本机 443 不通，codeload 通
+  tar xzf sf.tar.gz --strip-components=1
+  python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   # asyncua==2.1.0 / pymodbus==3.8.6 / amqtt==0.12.1 / fastapi / numpy …
+  cd web && npm ci && npm run build            # node_modules 260 MB，产物 web/dist
+  VF_DEMO=1 VF_LANG=zh-CN TZ=Asia/Shanghai python -m vfactory serve --http 8800 --opcua 4840 --mqtt 1883 --modbus 5020
+  ```
+- 启动日志：`OPC UA listening on opc.tcp://0.0.0.0:4840/vfactory/` · `MQTT broker on :1883` · `Modbus TCP listening on :5020 units=[1,2,3,4,10,11,…,36]` · 厂区 `foundry-housing`（某转向器壳体铸造厂，**30 工位**，speed 10x，clock free）。
+- ⚠️ **实测坑①（部署必知）**：**不 build 前端时，API 与三协议全部正常，但首页 404**；build 出 `web/dist` 并**重启服务**后首页才 200 → **静态目录要在服务启动前就位**。
+- ⚠️ **实测坑②（客户端必知）**：**paho-mqtt 必须 `loop_start()` 起网络循环**，只 `connect()` 不起循环 → **订阅成功但一条消息都收不到**（我第一轮就是这么白测了）。
+- ⚠️ **实测坑③（口径）**：主题是**网关化命名** `vfactory/<plant>/<area>/<device>/<point>`，同时还存在 legacy `vfactory/<plant>/<device>/<point>` 与 `vfactory/<plant>/GW1/<device>/<point>` **两套并行**；NodeId 前缀是**小写 plant id**（`foundry-housing`），不是公众号截图里的 `Foundry-Housing`。
+
+### 9.2 ✅ 三协议真连（同一语义点三处读，一致）
+
+测试点 `FUR1/Setpoint/TapTemp`（出铁温度设定，writable，lo/hi 1420–1560）：
+
+| 协议 | 地址（来自 `/api/p/{pid}/signals/tree` 的三列字段） | 实测读数 |
+|---|---|---|
+| OPC UA | `ns=2;s=foundry-housing/FUR1/Setpoint/TapTemp` | **1500.0** |
+| Modbus TCP | `Unit 3 保持寄存器 4x 1002 float32 ABCD` → regs [17595, 32768] | **1500.0** |
+| MQTT | `vfactory/foundry-housing/melting/FUR1/Setpoint/TapTemp` | `{"value": 1500.0, "unit": "°C", "quality": "good", "ts": …}` |
+
+→ **信号树本身就给出三协议地址映射**（`opcua` / `mqtt` / `modbus` 三列），这是它最实用的一块。
+
+### 9.3 ✅ 写入即改仿真（**三协议互写 + 跨协议广播**）
+
+| 动作 | OPC UA 读 | Modbus 读 | REST 树读 | MQTT 推送 |
+|---|---|---|---|---|
+| 基线 | 1520.0 | 1520.0 | 1520.0 | 1520.0 |
+| **OPC UA 写 1520** | 1520.0 | **1520.0** | **1520.0** | — |
+| **MQTT 写 `.../set` `{"value":1530}`** | **1530.0** | **1530.0** | **1530.0** | — |
+| **Modbus 写保持寄存器（float32 ABCD）** | **1540.0** | **1540.0** | **1540.0** | **1540.0** |
+
+→ **三种协议都能写；写入立即改变仿真状态，并在其余协议上同步可见**（不只是改显示值）。**C3「端到端走真协议，不走 mock」拿到硬证据。**
+
+### 9.4 ✅⭐⭐⭐ ground truth（**C1 的实测证据：它真做出来了**）
+
+**注入**：`POST /api/p/foundry-housing/signals/comm` body `{protocol:'mqtt', mode:'disconnect', minutes:2, station:'FUR1'}`
+→ 返回规则 `{id, protocol, station, tag, mode, latency, t0, until, started, include_mes}`，信号页显示描述「**MQTT FUR1 断开**」+ 倒计时 `left_min`。
+⚠️ **按点位注入必须同时给设备**：只给 `tag` → `400 按点位注入时需要同时指定设备`。
+
+**标签计数**：`GET /api/p/{pid}/dataset/info` 的 `labels` 从 `{}` → `{'comm': 2}`（按 type 计数）。
+⚠️ **恢复语义的坑**：`POST {mode:''}` 返回 `rule:null` 但**规则并没有清掉**（`left_min` 继续倒数）→ **恢复要用 `DELETE /api/p/{pid}/signals/comm`（清全部）或 `DELETE /api/p/{pid}/signals/comm/{rid}`（按编号）**。清空后规则列表为空，**标签区间随即闭合**。
+
+**导出数据集** `GET /api/p/{pid}/dataset.zip?hours=24`（147 KB）：
+
+| 文件 | 内容 | 实测 |
+|---|---|---|
+| `tags.csv` | 时序宽表 | **456 行 × 528 点位，30 秒（仿真时间）一行** |
+| `events.csv` | 生产日志 | 42 行（光谱化验、球化完成、换刀、报警…） |
+| **`parts.csv`** | 零件档案 | 441 行；**`truth_defects` = 仿真内部真实缺陷（标准答案）**；`inspection_result` / `inspection_found` = 检测站给出的结论 → **「可直接评估漏检/误判」** |
+| **`labels.csv`** | **标签区间** | `station,type,name,start_t_s,end_t_s,start,end`；`type ∈ failure / fault / planned / changeover / scenario / comm`；**实测样例**：`MQTT:FUR1,comm,MQTT FUR1 断开,13572,13654,2026-12-24 14:46:03,2026-12-24 14:47:25`（恢复后 end 闭合，不再是「（进行中）」） |
+| `README.md` | 用法说明 | 原文写明：**「异常检测：用 tags.csv 训练，用 labels.csv 的 failure/fault 区间做评估」「质量预测：parts.csv 的 pour_temp、mg、sand_moisture、compactability、ce → truth_defects」「刀具磨损：Spindle/Load + Tools/Txx/LifeCount + 换刀事件」** |
+
+→ ⭐⭐⭐ **「前期仿真测试不能替代真实工况验收」这句免责，和「拿什么当答案」这件实事，是同时成立的。** 我们缺的正是这个。
+
+### 9.5 ✅ 标准交付包（C6 实测）
+
+`GET /api/p/foundry-housing/delivery.zip`（107 KB）内容：
+`README.md`(6.7 KB) + **`points.xlsx`(65 KB)** + **`layout.dxf`(39 KB)** + **`models/*.glb`（17 个模型，1.6–32 KB：induction_furnace / molding_line / cnc / inspection / warehouse / agv_fleet / cell / plc / gateway / sink / switch …）**；另有独立端点 `GET /api/p/{pid}/points.xlsx`。
+→ **交付物格式确实是「行业可交换格式」三件套（点表 / 平面图 / 3D 模型），不是自造私有格式。**
+
+### 9.6 ⚠️ 两条口径更正（**对外必须按官方口径**）
+
+1. **公众号截图那句「Unit 10 is the energy meter」在 demo 厂区对不上**。实测 Modbus 是「**一设备一 unit**」：
+   `SAND1→1 · SHOT1→2 · FUR1→3 · FUR2→4 · TRT1→11 · MOLD1→12 · COOL1→13 · CNC1–6→14–19 · DEB1→20 · INS1→21 · ASRS1→22 · AGV→23 · CREW→24 · 队列(raw/cnc_in/deb_in/ins_in/fg/shot_in)→25–30 · CELL1→31 · PLC1→32 · NG1→33 · SW1→34 · GW1→35 · MES1→36`；
+   **能量是每设备各一个 `Common/EnergyKWh` 点位**（如 `FUR1/Common/EnergyKWh` → Unit 3 保持寄存器 4x 1033），**没有独立的 Unit 10 能量表**（Modbus 服务确实监听 unit 10，但点表里该 unit 无点位）→ **对外一律写「一设备一 unit」，别写 Unit 10**。
+2. **端口**：官方 README 默认 **Web 8800 / OPC UA 4840 / MQTT 1883 / Modbus 5020**（README 实为 `4840/vfactory/`、`1883` topic `vfactory/#`、`5020`）；公众号截图是自定端口 → **用官方口径**。
+
+### 9.7 ⚠️ 本次**未**验证的部分（如实交代）
+
+- **未按官方姿势跑 `docker compose up`**（磁盘/网络受限）→ 「一条命令起全栈」这条**未按官方路径验证**；本次是源码手工装 + 前端 build。
+- **Web UI 只验到首页 200**，未逐页点（信号页/工作台/教学端）。
+- **软 PLC 梯形图编辑器、S7 接管、继电器电路仿真器、raw-site mode（答案键打点评测）、教学端** 全部**未验**。
+- **AGPL-3.0 的法务边界未判断**。
+- 所有数字为**本机单次实测**，无重复实验、无 95% CI（它自己的实验方法学章节倒是写得很全）。
+
+### 9.8 实测后落点升级
+
+| 落点 | 状态 |
+|---|---|
+| **C1 ground truth 三栏（真值来源/可回放/判分器）** | ⭐⭐⭐ **已实测成立**：`truth_defects`（真值）+ `labels.csv` 区间（可回放）+ `inspection_result` 对照（判分器）三样齐 |
+| **C3 端到端走真协议** | ⭐⭐⭐ **已实测成立**：三协议互写 + 跨协议广播 |
+| **C6 交付包行业可交换格式** | ⭐⭐ **已实测成立**：`points.xlsx + layout.dxf + models/*.glb` |
+| **C5 raw-site mode（答案键评测打点 Agent）** | ⏳ **未验**（本次未切 raw-site 模式） |
+| **C7 写入门禁七件套** | ⏳ 机制已见（默认只读/写许可/联锁/看门狗/安全值/审计/Stop all writes），但**官方自陈未在真机验证** → 只能当设计范式 |
+| **C8 实验方法学** | ✅ 文档存在（重复实验+95% CI+全因子+GA+fork from now），**本次未跑** |
+| **C4 四块模型 / C9 多视图+24h 回放 / C11 PLC 对拍 / C12 AI tutor** | ⏳ 未验 |
+
 ## 附：元信息
 
 - 抓取方式：公众号页面（`appmsg_type=9`）→ `cgiDataNew.picture_page_info_list` 取 5 张长图 `cdn_url` → 下载 → 图内文字转录；仓库信息经 `api.github.com` 核实（github.com 本机 443 不通）。

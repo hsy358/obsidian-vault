@@ -20,10 +20,17 @@ related_notes:
   - 2026-11-30 - Agnes Harness (AGH) 分析 - 账本权威内核 + 双系统 + 受治理 RSI 与德勤调度内核对照.md
   - 2026-12-22 - Vork（Voyager）- Rust 写的 AI Agent 专用 3D VFX 渲染引擎（可证伪验收 × 场景即代码 × 基准诚实披露）与德勤落点.md
   - 2026-12-23 - Pi Roam（Earendil）- 开源 Coding Agent 变成多人 Agent 操作系统（Chord 能力刻度 × Durable 持久执行 × 插件热重载）与德勤落点.md
+  - 2026-12-24 - MiniSkydive（MiG-NJU）开源全双工桌面 Agent - Fast/Deep 双模 × 端侧 ASR × Computer Memory × 自建 Skydive-Arena 与德勤落点.md
 source_article: /root/vault/2-Areas/公众号文章/2026-12-18 - openSkydive 开源了！动动嘴，让 AI 帮你操作电脑.md
 ---
 
 # openSkydive —— 桌面 Agent 第一次把「保证 / 尽力」和「基准怎么测的」写进了产品文档
+
+> ⚠️ **2026-12-24 修订（重要）**：本篇记录 openSkydive **论文自报**的 OSWorld-Verified **93.5%**。
+> 同日核实 **MiniSkydive（MiG-NJU，Apache-2.0，⭐1,078）** 时发现：**MiniSkydive 团队用同一个 DeepSeek-V4.1-Flash 骨干、同样 360 任务 / 30 步预算 / 纯截图条件下复测 openSkydive，测得 Avg 14.4% / SR 14.2%**（同表里 MiniSkydive 47.5/47.2、Baseline CUA 47.2/46.7）→ **自报与第三方复测差 79 个百分点**。
+> 差异来源 README 未解释（骨干/任务子集/流式-vs-轮次 harness/步数预算都可能不同），**但结论不变：对外引用 openSkydive 的 93.5% 必须同时写出第三方复测值与口径条件**。
+> 详见姊妹篇：`2026-12-24 - MiniSkydive（MiG-NJU）…与德勤落点.md`（§3.1）。
+> 另：命名地雷由「三个 Skydive」更新为**四个**——OpenAI Skydive（闭源）/ openSkydive（本篇）/ **MiniSkydive（MiG-NJU）** / Freefall（法国人）。
 
 > 这篇公众号本身是官方宣传稿（作者号 openJiuwen），**数字口径有可查的出入**。但顺着它挖到仓库与论文后，发现这是**近几个月我们收到的「诚实度最高」的桌面 Agent 样本**：它主动写明「asks first 会漏」「Private mode 不保证什么」「加速完全来自本地模型、日常任务根本没用上本地模型」「被剔除的跑分和原因」「Windows v1 成本是估算的」。本篇价值**不在它多快，而在它把不确定的部分全部标了出来**——这正是我们「可证伪验收 + 诚实披露」内核下限可以抄的样板。
 
