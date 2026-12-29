@@ -90,7 +90,7 @@ Jev Noul 决策 → 输出 `{action: "act" | "quiet", checks: [...]}`。
 | `/root/.openclaw/workspace/skills/jev-filter/jev_heartbeat.py` | 主体 wrapper（170 行） |
 | `/root/.openclaw/workspace/skills/jev-filter/heartbeat_demo.py` | 5 场景 demo |
 | `/root/.openclaw/workspace/HEARTBEAT.md` | **之前为空，现改造为 Jev 驱动** |
-| `/root/vault/2-Areas/AI-Agent-研究/Jev-OpenClaw-集成/2026-09-22 - Jev ④ Heartbeat 智能化接入完成.md` | 本笔记 |
+| `/root/vault/1-Projects/德勤/物理AI实验室/研究笔记/Jev-OpenClaw-集成/2026-09-22 - Jev ④ Heartbeat 智能化接入完成.md` | 本笔记 |
 
 ## 七、HEARTBEAT.md 改造前后对比
 

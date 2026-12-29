@@ -3,7 +3,7 @@ title: "Anthropic Knowledge Work Plugins：AI Native 组织 Workspace 的官方�
 type: document
 source: video
 file_type: md
-file_path: /root/vault/2-Areas/AI-Agent-研究/2026-10-28 - Anthropic Knowledge Work Plugins - AI Native 组织 Workspace 对标分析.md
+file_path: /root/vault/2-Areas/AI-Agent-研究/2026-10-28 - Anthropic Knowledge Work Plugins - AI Native 组织 Workspace 对标分析.md2026-10-28 - Anthropic Knowledge Work Plugins - AI Native 组织 Workspace 对标分析.md
 uploaded_date: 2026-10-28
 title_short: "Knowledge Work Plugins 分析"
 description: "Anthropic 官方 Claude Cowork 插件生态全面拆解：123 个插件、252 个 skill、插件规范（渐进披露/触发语/~~占位符/tool-agnostic）、三模式定制 SOP，以及对德勤 AI Native 组织 Workspace MVP 的直接映射"
@@ -20,7 +20,7 @@ tags:
   - workplace-workspace
   - research
 related:
-  - "2-Areas/AI-Agent-研究/2026-10-28 - SolidCraft - 纯 Rust 参数化 3D CAD 与 MCP Agent 接入.md"
+  - "1-Projects/德勤/物理AI实验室/研究笔记/2026-10-28 - SolidCraft - 纯 Rust 参数化 3D CAD 与 MCP Agent 接入.md"
   - "2-Areas/AI-Agent-研究/2026-10-28 - DeepSeek Harness + DS Bot - 架构分析与德勤项目借鉴点.md"
   - "1-Projects/求职-德勤/README.md"
 source_note: "何大人提供（github.com/anthropics/knowledge-work-plugins），2026-10-28"

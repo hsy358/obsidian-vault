@@ -6,10 +6,10 @@ pub_time: 未抓取到公众号发布时间
 type: wechat-article-summary
 tags: [公众号, AI-Agent, 长期记忆, MemoraX, Claude Code, Codex, DeepSeek-Harness, OpenCode, MCP, Coding-Agent]
 related:
-  - /root/vault/2-Areas/公众号文章/2026-08-03 - 腾讯把 Agent 记忆系统开源了，TencentDB Agent Memory 实测.md
-  - /root/vault/2-Areas/公众号文章/2026-07-16 - 我为什么改造Multica再它读懂AgentWaker.md
-  - /root/vault/2-Areas/公众号文章/2026-06-15 - Agent-MemoryForge 2.0 今天发布.md
-  - /root/vault/2-Areas/AI-Agent-研究/
+  - /root/vault/2-Areas/公众号文章/2026-08-03 - 腾讯把 Agent 记忆系统开源了，TencentDB Agent Memory 实测.md2026-08-03 - 腾讯把 Agent 记忆系统开源了，TencentDB Agent Memory 实测.md
+  - /root/vault/2-Areas/公众号文章/2026-07-16 - 我为什么改造Multica再它读懂AgentWaker.md2026-07-16 - 我为什么改造Multica再它读懂AgentWaker.md
+  - /root/vault/2-Areas/公众号文章/2026-06-15 - Agent-MemoryForge 2.0 今天发布.md2026-06-15 - Agent-MemoryForge 2.0 今天发布.md
+  - /root/vault/1-Projects/德勤/物理AI实验室/研究笔记/
 ---
 
 # MemoraX Code — Coding Agent 的长期记忆插件

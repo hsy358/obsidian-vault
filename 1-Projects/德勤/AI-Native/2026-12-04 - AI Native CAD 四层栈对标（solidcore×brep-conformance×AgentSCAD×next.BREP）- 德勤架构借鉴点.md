@@ -5,14 +5,14 @@ type: analysis-note
 project: 德勤 / AI-Native
 status: 四个项目全部完成许可证与 README 级核验
 owner: 何大人
-source_article: 2-Areas/公众号文章/2026-11-11 - 网页直接跑工业级建模？Rust与WebGPU重构3D.md
+source_article: 1-Projects/德勤/物理AI实验室/公众号文章/2026-11-11 - 网页直接跑工业级建模？Rust与WebGPU重构3D.md
 related_notes:
   - 2026-12-04 - 跨 Harness 编排器设计对标（T3 Code × Orca）- 德勤内核 v0.1 缺口清单.md
   - 2026-11-05 - 德勤 Agent 平台借鉴清单 v1（Autoloop×Super-agent×DSH）.md
   - 2026-11-05 - 德勤 Agent 调度内核原型 v0.1 - 实现与验收.md
-  - ../2-Areas/AI-Agent-研究/2026-12-03 - solidworks-automation-skill - Agent 驱动桌面 CAD 自动化与「工具成功≠任务成功」验收范式.md
-  - ../2-Areas/AI-Agent-研究/2026-12-02 - Scenario for Blender - MCP 把生成式 AI 嵌进专业软件的范式（附 GitHub 核实与德勤借鉴点）.md
-  - ../2-Areas/AI-Agent-研究/2026-12-02 - Blueprint（Claude Code Skill）- 草图到可参数化 3D 房子 + Skills 生态的官方入口 npx skills.md
+  - ../1-Projects/德勤/物理AI实验室/研究笔记/2026-12-03 - solidworks-automation-skill - Agent 驱动桌面 CAD 自动化与「工具成功≠任务成功」验收范式.md
+  - ../1-Projects/德勤/物理AI实验室/研究笔记/2026-12-02 - Scenario for Blender - MCP 把生成式 AI 嵌进专业软件的范式（附 GitHub 核实与德勤借鉴点）.md
+  - ../1-Projects/德勤/物理AI实验室/研究笔记/2026-12-02 - Blueprint（Claude Code Skill）- 草图到可参数化 3D 房子 + Skills 生态的官方入口 npx skills.md
 tags: [德勤项目, AI-Native, Rust, WebGPU, AgentSCAD, solidcore, nextBREP, 执行器抽象层, 能力声明, 许可红线]
 ---
 

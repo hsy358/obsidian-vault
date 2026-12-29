@@ -17,7 +17,7 @@ related_notes:
   - 2026-12-21 - GNM（Google）- 生成式人体参数化模型生态（GNM Head × GNM Prediction）与德勤 Physical AI 落点.md
   - 2026-12-23 - Tripo H3.5（VAST）- AI 3D 基座模型（素模真实几何 × Disciplined Detail × MCP 与成本规则全公开 × 生成即推断）与德勤落点.md
   - 2026-12-21 - GNM（Google）- 生成式人体参数化模型生态（GNM Head × GNM Prediction）与德勤 Physical AI 落点.md
-source_article: /root/vault/2-Areas/公众号文章/2026-12-23 - 谷歌扔出王炸：3D 数字人头部引擎开源，第一天冲顶 GitHub 热榜.md
+source_article: /root/vault/1-Projects/德勤/物理AI实验室/公众号文章/2026-12-23 - 谷歌扔出王炸：3D 数字人头部引擎开源，第一天冲顶 GitHub 热榜.md
 ---
 
 # GNM 更新 —— 两天内热度翻倍，而「只剩头」这个判断其实已经过期了

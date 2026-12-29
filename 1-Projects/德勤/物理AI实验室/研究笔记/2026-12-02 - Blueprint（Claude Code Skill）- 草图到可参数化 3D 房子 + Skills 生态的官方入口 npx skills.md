@@ -10,10 +10,10 @@ skills_cli: https://github.com/vercel-labs/skills
 verified: 2026-12-02（GitHub API + README 逐行核实）
 tags: [Skills生态, npx-skills, Claude-Code, Skill, 参数化建模, 图纸理解, 文档解析, 验收判据, 上下文工程, 统一寻址, Agent工作流, 开源项目]
 related:
-  - /root/vault/2-Areas/公众号文章/2026-11-27 - 我如何把任何草图变成一个你可以走进去的3D房子.md
-  - /root/vault/2-Areas/AI-Agent-研究/2026-12-02 - Scenario for Blender 源码级拆解 - 本地 MCP Server 的六层工程实现.md
-  - /root/vault/2-Areas/AI-Agent-研究/2026-12-02 - WorkBuddy + supOS - AI 生成 3D 工厂如何接上真数据（场景包契约 + UNS 统一寻址）.md
-  - /root/vault/2-Areas/公众号文章/2026-11-09 - 杨梅工业实践：图纸理解难题拆解和应对思路.md
+  - /root/vault/1-Projects/德勤/物理AI实验室/公众号文章/2026-11-27 - 我如何把任何草图变成一个你可以走进去的3D房子.md
+  - /root/vault/1-Projects/德勤/物理AI实验室/研究笔记/2026-12-02 - Scenario for Blender 源码级拆解 - 本地 MCP Server 的六层工程实现.md
+  - /root/vault/1-Projects/德勤/物理AI实验室/研究笔记/2026-12-02 - WorkBuddy + supOS - AI 生成 3D 工厂如何接上真数据（场景包契约 + UNS 统一寻址）.md
+  - /root/vault/1-Projects/德勤/物理AI实验室/公众号文章/2026-11-09 - 杨梅工业实践：图纸理解难题拆解和应对思路.md
 ---
 
 # Blueprint（Claude Code Skill）—— 草图到可参数化 3D 房子 + Skills 生态的官方入口

@@ -85,7 +85,7 @@ classification: image
 tags: [Palantir, AIP, Ontology, Agent平台, 企业级AI, 端到端, 智能体, MCP, 上下文工程, AI治理, FDE, 竞品参考, 德勤, 信息图, 待归档]
 status: archived
 archive_date: 2026-07-30
-archive_path: /root/vault/2-Areas/AI-Agent-研究/images/
+archive_path: /root/vault/1-Projects/德勤/物理AI实验室/研究笔记/images/
 archived_from: 0-Inbox
 ---
 
@@ -226,7 +226,7 @@ archived_from: 0-Inbox
 
 1. ✅ **本次已完成**：图归档 + sidecar 解析
 2. ⏳ **强烈建议**：在 `/root/vault/1-Projects/德勤/AI-Native/截图/` 下建新子目录 `Palantir-AIP-参考/`，放符号链接或写引用笔记（避免重复但保留德勤项目内的可见性）
-3. ⏳ **可选**：写一份 `/root/vault/2-Areas/AI-Agent-研究/2026-07-30 - 企业 AI Agent 平台四层图叠加.md`，把今天 4 张图合并成完整讲稿
+3. ⏳ **可选**：写一份 `/root/vault/1-Projects/德勤/物理AI实验室/研究笔记/2026-07-30 - 企业 AI Agent 平台四层图叠加.md`，把今天 4 张图合并成完整讲稿
 4. ⏳ **可选**：跟德勤现有的"AI-Native/AgentSpace-部署"做对标，看哪些模块已有、哪些待建
 
 ## 六、引用
@@ -235,5 +235,5 @@ archived_from: 0-Inbox
 - **同主题研究**：今天已归档的 3 张图 + 之前的 `Multica / Harness Handbook / OKF` 笔记
 - **相关笔记**：
   - `/root/vault/1-Projects/德勤/AI-Native/`（已有 11 个子目录，含 agents/AgentSpace-部署/Hermes-配置/executor/langgraph 等）
-  - `/root/vault/2-Areas/AI-Agent-研究/2026-07-25 - Multica - GitHub 仓库分析.md`（同赛道竞品）
-  - `/root/vault/2-Areas/AI-Agent-研究/2026-06-22 - Google Cloud OKF Open Knowledge Format.md`（本体层轻量替代）
+  - `/root/vault/2-Areas/AI-Agent-研究/2026-07-25 - Multica - GitHub 仓库分析.md2026-07-25 - Multica - GitHub 仓库分析.md`（同赛道竞品）
+  - `/root/vault/1-Projects/德勤/AI-Native/笔记/2026-06-22 - Google Cloud OKF Open Knowledge Format.md2026-06-22 - Google Cloud OKF Open Knowledge Format.md`（本体层轻量替代）

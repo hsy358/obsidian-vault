@@ -1,7 +1,7 @@
 ---
 type: article
 file_type: markdown
-file_path: /root/vault/2-Areas/公众号文章/2026-09-29 - OpenRig：将离散AI Agent编织为持久化协作系统的多智能体编排实践.md
+file_path: /root/vault/2-Areas/公众号文章/2026-09-29 - OpenRig：将离散AI Agent编织为持久化协作系统的多智能体编排实践.md2026-09-29 - OpenRig：将离散AI Agent编织为持久化协作系统的多智能体编排实践.md
 source: 微信公众号
 uploaded_date: 2026-09-29
 title: OpenRig：将离散 AI Agent 编织为持久化协作系统的多智能体编排实践

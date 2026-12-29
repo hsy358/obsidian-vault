@@ -291,4 +291,4 @@ source: 公众号《Google 开源了具身 Agent 方案：把大模型、仿真�
 - claudegpt.si（Gemini 4 Hydrogen 定价整理）：https://claudegpt.si/news/gemini-4-hydrogen-robotics
 
 **公众号**
-- 《Google 开源了具身 Agent 方案：把大模型、仿真和真机连起来》（具身Agent，2026-11-19）→ 存档：`/root/vault/2-Areas/公众号文章/2026-11-19 - Google 开源了具身 Agent 方案：把大模型、仿真和真机连起来.md`
+- 《Google 开源了具身 Agent 方案：把大模型、仿真和真机连起来》（具身Agent，2026-11-19）→ 存档：`/root/vault/1-Projects/德勤/物理AI实验室/公众号文章/2026-11-19 - Google 开源了具身 Agent 方案：把大模型、仿真和真机连起来.md`

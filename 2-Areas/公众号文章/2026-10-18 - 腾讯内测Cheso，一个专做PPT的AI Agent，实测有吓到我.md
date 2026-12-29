@@ -7,7 +7,7 @@ account: 产品笔记
 published_date: 2026-10-18
 source_url: https://mp.weixin.qq.com/s/EzrkDXCRF43-mTJzfh5L5A
 uploaded_date: 2026-10-18
-file_path: /root/vault/2-Areas/公众号文章/2026-10-18 - 腾讯内测Cheso，一个专做PPT的AI Agent，实测有吓到我.md
+file_path: /root/vault/2-Areas/公众号文章/2026-10-18 - 腾讯内测Cheso，一个专做PPT的AI Agent，实测有吓到我.md2026-10-18 - 腾讯内测Cheso，一个专做PPT的AI Agent，实测有吓到我.md
 tags: [AI, Agent, PPT, 腾讯, Cheso]
 description: "腾讯内测 AI Agent 产品 Cheso，专做 PPT 的实测体验"
 ---

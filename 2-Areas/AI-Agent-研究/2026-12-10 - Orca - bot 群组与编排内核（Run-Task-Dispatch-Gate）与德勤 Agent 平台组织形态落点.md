@@ -21,7 +21,7 @@ related_notes:
   - 2026-11-30 - Agnes Harness (AGH) 分析 - 账本权威内核 + 双系统 + 受治理 RSI 与德勤调度内核对照.md
   - 2026-11-22 - LobeHub × DeepSeek Harness（super-agent）- 组织级 Agent 路线对比与德勤项目借鉴点.md
   - 2026-10-28 - DeepSeek Harness + DS Bot - 架构分析与德勤项目借鉴点.md
-source_article: /root/vault/2-Areas/公众号文章/2026-11-25 - 用Orca搭了个多Agent团队，一个人就能带一支队伍.md
+source_article: /root/vault/2-Areas/公众号文章/2026-11-25 - 用Orca搭了个多Agent团队，一个人就能带一支队伍.md2026-11-25 - 用Orca搭了个多Agent团队，一个人就能带一支队伍.md
 ---
 
 # Orca —— 从"聊天窗口"到"一支队伍"
@@ -186,4 +186,4 @@ source_article: /root/vault/2-Areas/公众号文章/2026-11-25 - 用Orca搭了�
 - Bot 连接器（渠道表）：https://orca.dev/docs/bots/connectors
 - Bot 安全（权限 / Who can ask / 数据留存）：https://orca.dev/docs/bots/security
 - 编排 CLI 规格（Run/Task/Worker/Gate 语义）：`src/cli/specs/orchestration*.ts`
-- 公众号存档（本地）：`/root/vault/2-Areas/公众号文章/2026-11-25 - 用Orca搭了个多Agent团队，一个人就能带一支队伍.md`
+- 公众号存档（本地）：`/root/vault/2-Areas/公众号文章/2026-11-25 - 用Orca搭了个多Agent团队，一个人就能带一支队伍.md2026-11-25 - 用Orca搭了个多Agent团队，一个人就能带一支队伍.md`

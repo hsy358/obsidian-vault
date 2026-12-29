@@ -19,7 +19,7 @@ related_notes:
   - 2026-11-30 - Agnes Harness (AGH) 分析 - 账本权威内核 + 双系统 + 受治理 RSI 与德勤调度内核对照.md
   - 2026-11-05 - Agent Autoloop 本机实跑结论
   - 2026-12-10 - T3 Code - 多 Agent 统一控制面（MIT）与遥测风波核验 及德勤编排层借鉴点.md
-source_article: /root/vault/2-Areas/公众号文章/2026-12-21 - Qwen4-35B-A3B Pi 特调版来了，Token 省 28%.md
+source_article: /root/vault/2-Areas/公众号文章/2026-12-21 - Qwen4-35B-A3B Pi 特调版来了，Token 省 28%.md2026-12-21 - Qwen4-35B-A3B Pi 特调版来了，Token 省 28%.md
 ---
 
 # HF Harness Adapters —— 「把模型特调给某个 harness」这条新轴

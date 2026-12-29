@@ -3,7 +3,7 @@ title: "Unitree RobotSkills —— 宇树官方机器人技能库（SKILL 规范
 type: research-note
 created: 2026-12-16
 source_article: "https://mp.weixin.qq.com/s/N-b3BkP0IyQTA8yRdX_pCg"
-source_article_file: "2-Areas/公众号文章/2026-12-13 - 宇树开源机器人 Skills：让 Codex、Claude Code 直接控制机器人.md"
+source_article_file: "1-Projects/德勤/物理AI实验室/公众号文章/2026-12-13 - 宇树开源机器人 Skills：让 Codex、Claude Code 直接控制机器人.md"
 repo: "https://github.com/unitreerobotics/unitree_robotskills"
 license: "Apache-2.0"
 tags: [物理智能, Physical-AI, 具身智能, Agent-Skills, MCP, 安全边界, 可证伪验收, 德勤落点]
@@ -244,5 +244,5 @@ curl -s "https://api.github.com/repos/unitreerobotics/unitree_robotskills/git/tr
 
 ## 相关
 
-- 公众号原文（已归档）：`2-Areas/公众号文章/2026-12-13 - 宇树开源机器人 Skills：让 Codex、Claude Code 直接控制机器人.md`
+- 公众号原文（已归档）：`1-Projects/德勤/物理AI实验室/公众号文章/2026-12-13 - 宇树开源机器人 Skills：让 Codex、Claude Code 直接控制机器人.md`
 - 姊妹篇：《2026-11-30 - Robot Harnesses 29 项盘点》《2026-11-17 - Apple HALO》《2026-11-30 - Datawhale Dive into Embodied AI》《2026-10-28 - DeepSeek Harness + DS Bot》《2026-12-15 - Google Antigravity Robotics Plugin》

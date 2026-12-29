@@ -13,7 +13,7 @@ capture_note: "贴图号（appmsg_type=9）：正文 5 段文字存于 og:descri
 
 > 📌 本文为**贴图号**格式（`appmsg_type=9`）：正文主体是图片，文字部分仅 5 段。
 > 抓取记录：`parse.mjs` 返回空 → 从 `window.cgiDataNew` 的 `picture_page_info_list` 抽 5 个 `cdn_url` 逐张下载 → 视觉转录 + `og:description` 取全文。
-> 图片已落盘：`/root/vault/2-Areas/公众号文章/images/`（见文末）
+> 图片已落盘：`/root/vault/1-Projects/德勤/物理AI实验室/公众号文章/images/`（见文末）
 
 ## 正文
 

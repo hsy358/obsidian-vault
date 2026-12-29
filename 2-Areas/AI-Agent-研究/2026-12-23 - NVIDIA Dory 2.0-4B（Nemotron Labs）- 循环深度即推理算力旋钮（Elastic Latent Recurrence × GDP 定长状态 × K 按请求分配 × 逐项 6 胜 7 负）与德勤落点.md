@@ -18,7 +18,7 @@ related_notes:
   - 2026-06-28 - NemoClaw (NVIDIA) - GitHub Deep Research.md（德勤项目笔记夹）
   - 2026-12-03 - solidworks-automation-skill - Agent 驱动桌面 CAD 自动化与「工具成功≠任务成功」验收范式.md
   - 2026-12-06 - 德勤 Agent 调度内核原型 v0.1（2026-11-05 完成）
-source_article: /root/vault/2-Areas/公众号文章/2026-12-23 - 重磅！英伟达 Dory 2.0 循环4B 均分 58.6 碾压千问35B，AIME25 冲到 94.6….md
+source_article: /root/vault/2-Areas/公众号文章/2026-12-23 - 重磅！英伟达 Dory 2.0 循环4B 均分 58.6 碾压千问35B，AIME25 冲到 94.6….md2026-12-23 - 重磅！英伟达 Dory 2.0 循环4B 均分 58.6 碾压千问35B，AIME25 冲到 94.6….md
 ---
 
 # Dory 2.0 —— 「一个 checkpoint + 一个旋钮」换推理深度

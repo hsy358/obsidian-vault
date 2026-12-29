@@ -17,8 +17,8 @@ related_to: 德勤MVP产品分层
 
 | 项 | 路径 |
 |---|---|
-| 图片 | `/root/vault/2-Areas/AI-Agent-研究/images/2026-07-30_img_Palantir-AIP-end-to-end-agent-architecture.jpg` |
-| Sidecar 解析 | `/root/vault/2-Areas/AI-Agent-研究/images/2026-07-30_img_Palantir-AIP-end-to-end-agent-architecture.md` |
+| 图片 | `/root/vault/1-Projects/德勤/物理AI实验室/研究笔记/images/2026-07-30_img_Palantir-AIP-end-to-end-agent-architecture.jpg` |
+| Sidecar 解析 | `/root/vault/1-Projects/德勤/物理AI实验室/研究笔记/images/2026-07-30_img_Palantir-AIP-end-to-end-agent-architecture.md` |
 | commit | `a25fa98` |
 
 > 本索引只做"对标映射"，**不复制图的内容**——避免 vault 冗余。
@@ -92,7 +92,7 @@ related_to: 德勤MVP产品分层
 - **今天的 4 张研究图叠加**（合并讲稿）：todo
 - **Multica 笔记**：`2-Areas/AI-Agent-研究/2026-07-25 - Multica - GitHub 仓库分析.md`（同赛道竞品）
 - **Harness Handbook 笔记**：`2-Areas/AI-Agent-研究/2026-07-30 - Harness Handbook - 论文核心要点 + 项目分析.md`（模块 07 + 11 的借鉴源）
-- **OKF 笔记**：`2-Areas/AI-Agent-研究/2026-06-22 - Google Cloud OKF Open Knowledge Format.md`（模块 04 轻量替代候选）
+- **OKF 笔记**：`1-Projects/德勤/AI-Native/笔记/2026-06-22 - Google Cloud OKF Open Knowledge Format.md2026-06-22 - Google Cloud OKF Open Knowledge Format.md`（模块 04 轻量替代候选）
 - **SaaS 知识库全景图**：`2-Areas/AI-Agent-研究/images/2026-07-30_img_始图号-SaaS企业知识库技术全景.md`（概念层 4 架构）
 - **OKF 三段式**：`2-Areas/AI-Agent-研究/images/2026-07-30_img_AI云枢-LLM-wiki到OKF.md`（格式层）
 - **德勤 AgentSpace**：`1-Projects/德勤/AI-Native/AgentSpace-部署/`（已有 5 harness 部署）

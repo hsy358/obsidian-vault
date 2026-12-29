@@ -19,7 +19,7 @@ tags:
   - solidcraft
 related:
   - "1-Projects/OpenWork-部署/2026-10-28 - Rakazo 部署实录（2C4G 服务器完整落地）.md"
-  - "2-Areas/AI-Agent-研究/2026-10-28 - SolidCraft - 纯 Rust 参数化 3D CAD 与 MCP Agent 接入.md"
+  - "1-Projects/德勤/物理AI实验室/研究笔记/2026-10-28 - SolidCraft - 纯 Rust 参数化 3D CAD 与 MCP Agent 接入.md"
 server: "101.35.52.96 (腾讯云 2C4G, Ubuntu 24.04, nginx 1.24.0)"
 ---
 

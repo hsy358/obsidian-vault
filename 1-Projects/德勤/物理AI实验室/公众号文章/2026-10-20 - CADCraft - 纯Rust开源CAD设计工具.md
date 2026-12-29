@@ -1,7 +1,7 @@
 ---
 type: article-metadata
 file_type: html
-file_path: /root/vault/2-Areas/公众号文章/2026-10-20 - CADCraft - 纯Rust开源CAD设计工具.md
+file_path: /root/vault/1-Projects/德勤/物理AI实验室/公众号文章/2026-10-20 - CADCraft - 纯Rust开源CAD设计工具.md
 source: https://github.com/storytold/cadcraft
 uploaded_date: 2026-10-20
 title: "CADCraft - 纯Rust开源AutoCAD风格CAD制图工具"

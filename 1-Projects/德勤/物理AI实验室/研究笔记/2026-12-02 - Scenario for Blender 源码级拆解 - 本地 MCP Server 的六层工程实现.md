@@ -8,8 +8,8 @@ verified: 2026-12-02（GitHub API 拉取源码逐文件阅读，revision = main 
 license: GPL-3.0-or-later
 tags: [MCP, MCP-Server, 源码拆解, Agent工程化, 安全边界, 上下文预算, 工具契约, 知识治理, 资产溯源, 开源项目]
 related:
-  - /root/vault/2-Areas/AI-Agent-研究/2026-12-02 - Scenario for Blender - MCP 把生成式 AI 嵌进专业软件的范式（附 GitHub 核实与德勤借鉴点）.md
-  - /root/vault/2-Areas/公众号文章/2026-12-02 - 1.5K Star！把整个 AI 工作室塞进 Blender：这个开源插件彻底重做了 3D 工作流！.md
+  - /root/vault/1-Projects/德勤/物理AI实验室/研究笔记/2026-12-02 - Scenario for Blender - MCP 把生成式 AI 嵌进专业软件的范式（附 GitHub 核实与德勤借鉴点）.md
+  - /root/vault/1-Projects/德勤/物理AI实验室/公众号文章/2026-12-02 - 1.5K Star！把整个 AI 工作室塞进 Blender：这个开源插件彻底重做了 3D 工作流！.md
   - /root/vault/1-Projects/求职-金融知识工程/2026-12-02 - 何四燕_金融行业知识工程岗_匹配分析.md
 ---
 

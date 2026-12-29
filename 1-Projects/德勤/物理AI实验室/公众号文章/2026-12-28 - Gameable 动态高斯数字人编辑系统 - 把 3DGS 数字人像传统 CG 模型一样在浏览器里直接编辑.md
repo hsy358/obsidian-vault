@@ -77,4 +77,4 @@ status: 已核实（官方 site/pricing/developers + 引擎仓库 4 份 ADR 全�
 ---
 
 **完整研究笔记（含 4 份 ADR 逐条拆解、许可核验表、德勤落点 E1–E10）**：
-`/root/vault/2-Areas/AI-Agent-研究/2026-12-28 - Gameable 动态高斯数字人浏览器端编辑 - fork 治理 与空间分离 ADR 与德勤落点.md`
+`/root/vault/1-Projects/德勤/物理AI实验室/研究笔记/2026-12-28 - Gameable 动态高斯数字人浏览器端编辑 - fork 治理 与空间分离 ADR 与德勤落点.md`

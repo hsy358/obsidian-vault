@@ -5,7 +5,7 @@ source: https://github.com/google/ax
 author: Google
 uploaded_date: 2026-09-26
 tags: [Google, AX, Agent-Substrate, Kubernetes, gVisor, 编排器, 开源]
-file_path: /root/vault/2-Areas/AI-Agent-研究/Google-AX-Agent-Substrate/2026-09-26 - Google AX Agent Substrate 谷歌开源Agent编排器.md
+file_path: /root/vault/1-Projects/德勤/物理AI实验室/研究笔记/Google-AX-Agent-Substrate/2026-09-26 - Google AX Agent Substrate 谷歌开源Agent编排器.md
 ---
 
 # Google AX (Agent Substrate) — Kubernetes 原生 Agent 编排器

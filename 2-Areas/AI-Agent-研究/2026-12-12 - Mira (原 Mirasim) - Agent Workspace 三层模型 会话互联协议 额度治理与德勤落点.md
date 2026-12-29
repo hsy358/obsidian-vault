@@ -21,7 +21,7 @@ related_notes:
   - 2026-11-30 - Agnes Harness (AGH) 分析 - 账本权威内核 + 双系统 + 受治理 RSI 与德勤调度内核对照.md
   - 2026-10-28 - DeepSeek Harness + DS Bot - 架构分析与德勤项目借鉴点.md
   - 2026-12-10 - Visualize - 3D/2D 原理可视化课件与德勤双盲独立审查 哈希锁验收范式.md
-source_article: /root/vault/2-Areas/公众号文章/2026-12-11 - 把多台电脑组成 Agent 集群，让 Codex、Claude、Antigravity完美协同，太爽了.md
+source_article: /root/vault/2-Areas/公众号文章/2026-12-11 - 把多台电脑组成 Agent 集群，让 Codex、Claude、Antigravity完美协同，太爽了.md2026-12-11 - 把多台电脑组成 Agent 集群，让 Codex、Claude、Antigravity完美协同，太爽了.md
 ---
 
 # Mira（原 Mirasim）—— 从「并行窗口」到「人机同处一个空间」
@@ -286,7 +286,7 @@ Mira 的会话可**中途换智能体、保留对话** → 我们的执行器抽
 
 ## 8. 相关文件
 
-- 公众号原文存档：`/root/vault/2-Areas/公众号文章/2026-12-11 - 把多台电脑组成 Agent 集群，让 Codex、Claude、Antigravity完美协同，太爽了.md`
+- 公众号原文存档：`/root/vault/2-Areas/公众号文章/2026-12-11 - 把多台电脑组成 Agent 集群，让 Codex、Claude、Antigravity完美协同，太爽了.md2026-12-11 - 把多台电脑组成 Agent 集群，让 Codex、Claude、Antigravity完美协同，太爽了.md`
 - 官方教程全文（198KB，25 章）：`https://mira.pro/llms-full.zh.txt`
 - 官方文档：`https://mira.pro/docs/zh/{messaging,orchestrate,team,cloud-hosts,organizations,privacy,models,usage}`
 - 前序研究：`2026-12-10 - Orca …` / `2026-12-10 - T3 Code …` / `2026-12-03 - 拆开 T3 Code 和 Orca …`（公众号）

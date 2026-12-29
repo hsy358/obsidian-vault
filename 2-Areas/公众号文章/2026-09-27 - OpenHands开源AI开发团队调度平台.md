@@ -28,7 +28,7 @@ https://github.com/All-Hands-AI/OpenHands
 ## 关联研究
 - AgentRouter（AgentSpace 内置多 harness 识别）→ `/root/vault/1-Projects/德勤/AI-Native/AgentSpace-部署/`
 - Jev Filter → `/root/.openclaw/workspace/skills/jev-filter/`
-- CLM（Stanford 对比语言模型）→ `/root/vault/2-Areas/公众号文章/2026-09-27 - 斯坦福CLM开源16ms干翻Jev150ms.md`
+- CLM（Stanford 对比语言模型）→ `/root/vault/2-Areas/公众号文章/2026-09-27 - 斯坦福CLM开源16ms干翻Jev150ms.md2026-09-27 - 斯坦福CLM开源16ms干翻Jev150ms.md`
 
 ## 思考
 - OpenHands 定位：多 Agent 调度平台

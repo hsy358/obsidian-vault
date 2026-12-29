@@ -9,9 +9,9 @@ repo: https://github.com/scenario-labs/blender-plugin
 verified: 2026-12-02（GitHub API 核实）
 tags: [MCP, MCP-Server, Agent, 开源项目, Blender, 3D生成, PBR, 物理AI, 仿真环境, 上下文工程]
 related:
-  - /root/vault/2-Areas/公众号文章/2026-12-02 - 1.5K Star！把整个 AI 工作室塞进 Blender：这个开源插件彻底重做了 3D 工作流！.md
-  - /root/vault/2-Areas/AI-Agent-研究/2026-11-30 - Datawhale Dive into Embodied AI 开源教程 - 具身智能中文工程教程体系与德勤 Physical AI 借鉴点.md
-  - /root/vault/2-Areas/AI-Agent-研究/2026-10-28 - DeepSeek Harness + DS Bot - 架构分析与德勤项目借鉴点.md
+  - /root/vault/1-Projects/德勤/物理AI实验室/公众号文章/2026-12-02 - 1.5K Star！把整个 AI 工作室塞进 Blender：这个开源插件彻底重做了 3D 工作流！.md
+  - /root/vault/1-Projects/德勤/物理AI实验室/研究笔记/2026-11-30 - Datawhale Dive into Embodied AI 开源教程 - 具身智能中文工程教程体系与德勤 Physical AI 借鉴点.md
+  - /root/vault/2-Areas/AI-Agent-研究/2026-10-28 - DeepSeek Harness + DS Bot - 架构分析与德勤项目借鉴点.md2026-10-28 - DeepSeek Harness + DS Bot - 架构分析与德勤项目借鉴点.md
 ---
 
 # Scenario for Blender —— MCP 把生成式 AI 嵌进专业软件的范式

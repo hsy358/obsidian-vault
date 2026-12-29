@@ -31,7 +31,7 @@ tags: [Grok, Personal Agent, AI Agent, Agent架构, xAI]
 ## 关联项目
 
 - `/root/vault/1-Projects/德勤/` — 德勤AI Native项目研究
-- `/root/vault/2-Areas/AI-Agent-研究/` — AI Agent深度研究
+- `/root/vault/1-Projects/德勤/物理AI实验室/研究笔记/` — AI Agent深度研究
 
 ---
 

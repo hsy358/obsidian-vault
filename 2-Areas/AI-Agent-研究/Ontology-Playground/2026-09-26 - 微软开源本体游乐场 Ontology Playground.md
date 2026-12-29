@@ -5,7 +5,7 @@ source: https://mp.weixin.qq.com/s/KHX_2Z4Mmva0wJZVr-DYFQ
 author: 视界君（玩转 AI 视界）
 uploaded_date: 2026-09-26
 tags: [Microsoft, Ontology, Fabric, 本体论, RDF, OWL, AI-Agent]
-file_path: /root/vault/2-Areas/AI-Agent-研究/Ontology-Playground/2026-09-26 - 微软开源本体游乐场 Ontology Playground.md
+file_path: /root/vault/1-Projects/德勤/物理AI实验室/研究笔记/Ontology-Playground/2026-09-26 - 微软开源本体游乐场 Ontology Playground.md
 ---
 
 # 微软开源"本体游乐场" Ontology Playground

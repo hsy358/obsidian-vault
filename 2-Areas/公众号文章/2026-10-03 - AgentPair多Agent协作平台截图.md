@@ -1,7 +1,7 @@
 ---
 type: article-metadata
 file_type: wechat
-file_path: /root/vault/2-Areas/公众号文章/2026-10-03 - AgentPair多Agent协作平台截图.md
+file_path: /root/vault/2-Areas/公众号文章/2026-10-03 - AgentPair多Agent协作平台截图.md2026-10-03 - AgentPair多Agent协作平台截图.md
 source: 微信公众号/EKLabs
 uploaded_date: 2026-10-03
 title: AgentPair 多 Agent 协作平台截图 - 订单权限评估任务

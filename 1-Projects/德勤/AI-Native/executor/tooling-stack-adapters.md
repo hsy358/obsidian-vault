@@ -9,9 +9,9 @@ related:
   - /root/vault/1-Projects/德勤/AI-Native/executor/openwiki-adapter.py
   - /root/vault/1-Projects/德勤/AI-Native/executor/olmocr-adapter.py
   - /root/vault/1-Projects/德勤/AI-Native/executor/mcp-toolbox-adapter.py
-  - /root/vault/2-Areas/公众号文章/2026-07-04 - 拆解LangChain刚开源的OpenWiki：如何落地个人Wiki知识库.md
-  - /root/vault/2-Areas/公众号文章/2026-07-02 - PDF 进知识库前，先过这一关.md
-  - /root/vault/2-Areas/公众号文章/2026-07-01 - 你的 Agent 终于能碰数据库了：Google 开源的 mcp-toolbox 打通了 20+ 种数据引擎.md
+  - /root/vault/2-Areas/公众号文章/2026-07-04 - 拆解LangChain刚开源的OpenWiki：如何落地个人Wiki知识库.md2026-07-04 - 拆解LangChain刚开源的OpenWiki：如何落地个人Wiki知识库.md
+  - /root/vault/2-Areas/公众号文章/2026-07-02 - PDF 进知识库前，先过这一关.md2026-07-02 - PDF 进知识库前，先过这一关.md
+  - /root/vault/2-Areas/公众号文章/2026-07-01 - 你的 Agent 终于能碰数据库了：Google 开源的 mcp-toolbox 打通了 20+ 种数据引擎.md2026-07-01 - 你的 Agent 终于能碰数据库了：Google 开源的 mcp-toolbox 打通了 20+ 种数据引擎.md
 ---
 
 # AgentSpace 工具栈 adapters 借鉴清单

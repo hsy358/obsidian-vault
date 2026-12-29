@@ -16,12 +16,12 @@ tags:
 status: 已核验（GitHub API + README + FAQ + docs/user/telemetry.md + docs/internals/08_product-analytics.md + docs/user/subagents.md + docs/user/outside-agents.md + 源码 Identify.ts / telemetryId.ts / AnalyticsService.ts + settingsSearch.ts + 争议方 PR/Issue 记录）
 related_notes:
   - 2026-10-02 - T3Code 远程Agent控制面.md
-  - /root/vault/2-Areas/公众号文章/2026-12-03 - 拆开 T3 Code 和 Orca：跨 Harness 多 Agent 编排器怎么设计？.md
+  - /root/vault/2-Areas/公众号文章/2026-12-03 - 拆开 T3 Code 和 Orca：跨 Harness 多 Agent 编排器怎么设计？.md2026-12-03 - 拆开 T3 Code 和 Orca：跨 Harness 多 Agent 编排器怎么设计？.md
   - 2026-10-28 - DeepSeek Harness + DS Bot - 架构分析与德勤项目借鉴点.md
   - 2026-11-22 - LobeHub × DeepSeek Harness（super-agent）- 组织级 Agent 路线对比与德勤项目借鉴点.md
   - 2026-12-01 - Deep Agents 分析 - LangChain 官方生产级 Agent Harness 与德勤借鉴点.md
   - 2026-12-06 - Pascal Editor - AI 原生建筑设计软件与德勤执行器契约落点.md
-source_article: /root/vault/2-Areas/公众号文章/2026-11-26 - Gemini 4 Neon 带火了 T3 Code（附保姆级教程，及遥测关闭方法）.md
+source_article: /root/vault/2-Areas/公众号文章/2026-11-26 - Gemini 4 Neon 带火了 T3 Code（附保姆级教程，及遥测关闭方法）.md2026-11-26 - Gemini 4 Neon 带火了 T3 Code（附保姆级教程，及遥测关闭方法）.md
 ---
 
 # T3 Code —— 多 Agent 统一控制面，与「遥测风波」的核验
@@ -210,4 +210,4 @@ export T3CODE_OTEL_SDK_DISABLED=true   # 关中继诊断（争议方建议加的
 - 反向 MCP：https://github.com/pingdotgg/t3code/blob/main/docs/user/outside-agents.md
 - 商标条款：https://github.com/pingdotgg/t3code/blob/main/TRADEMARK.md
 - 争议方审计长文（18 弹）：https://x.com/realchendahuang/article/2125433686384591077
-- 公众号存档（本地）：`/root/vault/2-Areas/公众号文章/2026-11-26 - Gemini 4 Neon 带火了 T3 Code（附保姆级教程，及遥测关闭方法）.md`
+- 公众号存档（本地）：`/root/vault/2-Areas/公众号文章/2026-11-26 - Gemini 4 Neon 带火了 T3 Code（附保姆级教程，及遥测关闭方法）.md2026-11-26 - Gemini 4 Neon 带火了 T3 Code（附保姆级教程，及遥测关闭方法）.md`

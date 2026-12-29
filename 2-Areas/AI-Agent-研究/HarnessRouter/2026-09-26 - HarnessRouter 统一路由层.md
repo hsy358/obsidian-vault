@@ -5,7 +5,7 @@ source: https://github.com/HarnessRouter/harnessrouter
 author: HarnessRouter
 uploaded_date: 2026-09-26
 tags: [HarnessRouter, Agent框架, 统一路由, 开源, UHP协议]
-file_path: /root/vault/2-Areas/AI-Agent-研究/HarnessRouter/2026-09-26 - HarnessRouter 统一路由层.md
+file_path: /root/vault/1-Projects/德勤/物理AI实验室/研究笔记/HarnessRouter/2026-09-26 - HarnessRouter 统一路由层.md
 ---
 
 # HarnessRouter — Agent 统一路由层

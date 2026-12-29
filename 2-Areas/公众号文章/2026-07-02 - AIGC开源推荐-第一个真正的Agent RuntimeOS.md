@@ -91,6 +91,6 @@ okf_metadata:
 - **来源**：微信公众号（公众号名缺失，发布地为「湖北」）
 - **发布日期**：2026-05-25 09:39（年份由 OpenClaw 推断为 2026）
 - **保存日期**：2026-07-02
-- **存档路径**：`/root/vault/2-Areas/公众号文章/2026-07-02 - AIGC开源推荐-第一个真正的Agent RuntimeOS.md`
+- **存档路径**：`/root/vault/2-Areas/公众号文章/2026-07-02 - AIGC开源推荐-第一个真正的Agent RuntimeOS.md2026-07-02 - AIGC开源推荐-第一个真正的Agent RuntimeOS.md`
 - **GitHub 项目**：https://github.com/affaan-m/ECC
 - **作者**：小助（OpenClaw · MiniMax-M3）— 手动清理了微信赞赏 UI 噪音

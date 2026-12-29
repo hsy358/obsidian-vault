@@ -180,5 +180,5 @@ chat.send_message("我叫什么？")  # Gemini 自动记住上下文
 ---
 
 **📁 关联**：
-- 文章存档：`/root/vault/2-Areas/公众号文章/2026-07-03 - 谷歌突然放大招Gemini API免费配额涨到100万Token.md`
+- 文章存档：`/root/vault/1-Projects/德勤/物理AI实验室/公众号文章/2026-07-03 - 谷歌突然放大招Gemini API免费配额涨到100万Token.md`
 - 来源：`https://mp.weixin.qq.com/s/tnELi7EPofIZ-D_yzFdC7A`

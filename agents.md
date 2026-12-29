@@ -143,7 +143,7 @@ YYYY-MM-DD_<类型>_<标题>.<扩展名>
 - **找不到** → 告诉用户"未找到"，不要瞎猜
 
 ### 3. 处理链接
-- 微信文章 → `/root/vault/2-Areas/公众号文章/YYYY-MM-DD - 标题.md`（**PARA 后新位置**）
+- 微信文章 → `/root/vault/1-Projects/德勤/物理AI实验室/公众号文章/YYYY-MM-DD - 标题.md`（**PARA 后新位置**）
 - 普通网页 → 看内容定（一般是 `2-Areas/AI-Agent-研究/`）
 
 ### 4. 写新笔记（PARA 判断）

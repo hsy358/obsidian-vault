@@ -27,8 +27,8 @@ tags: [ppt, skill-pack, 重复上传, 已安装, v1.0]
 related_files:
   - /root/.openclaw/workspace/skills/ppt-skills/
   - /root/vault/5-Journal/学习总结/PPT/2026-06-22_md_PPT-技能使用.md
-  - /root/vault/2-Areas/公众号文章/2026-05-11 - 再盘 24 个开源的 AI PPT Skill，推荐收藏.md
-  - /root/vault/2-Areas/公众号文章/2026-05-11 - 给大家推荐10个做精美PPT的Skill，30秒生成10页，帮你省下半天的排版时间 ！.md
+  - /root/vault/2-Areas/公众号文章/2026-05-11 - 再盘 24 个开源的 AI PPT Skill，推荐收藏.md2026-05-11 - 再盘 24 个开源的 AI PPT Skill，推荐收藏.md
+  - /root/vault/2-Areas/公众号文章/2026-05-11 - 给大家推荐10个做精美PPT的Skill，30秒生成10页，帮你省下半天的排版时间 ！.md2026-05-11 - 给大家推荐10个做精美PPT的Skill，30秒生成10页，帮你省下半天的排版时间 ！.md
 
 action_taken:
   - 已按二进制文档 5 步走 SOP 存档到 /root/vault/0-Inbox/

@@ -5,7 +5,7 @@ url: https://loop.pingkai.cn/docs/quickstart
 captured_date: 2026-07-01
 publisher: 平凯星辰 (Pingkai Xingchen)
 related:
-  - /root/vault/2-Areas/公众号文章/2026-07-01 - 什么是 Loop？什么是平凯 Loop？.md
+  - /root/vault/2-Areas/公众号文章/2026-07-01 - 什么是 Loop？什么是平凯 Loop？.md2026-07-01 - 什么是 Loop？什么是平凯 Loop？.md
   - /root/vault/1-Projects/德勤/AI-Native/笔记/2026-06-29 - AI Native System 产品规划与功能架构开发说明.md
   - /root/vault/1-Projects/德勤/AI-Native/executor/
 tags: [平凯, Loop, Agent, 执行器, 德勤-调研, R3]

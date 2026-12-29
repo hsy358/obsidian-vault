@@ -7,9 +7,9 @@ captured_date: 2026-09-29
 type: research-report
 tags: [multi-agent, orchestration, ai-coding, claude-code, codex, tmux, npm-tool, openrig]
 related:
-  - /root/vault/2-Areas/AI-Agent-研究/2026-08-17 - loopany 开源项目调研.md
-  - /root/vault/2-Areas/AI-Agent-研究/2026-08-22 - openai-codex - GitHub 仓库分析.md
-  - /root/vault/2-Areas/AI-Agent-研究/2026-07-25 - Multica - GitHub 仓库分析.md
+  - /root/vault/2-Areas/AI-Agent-研究/2026-08-17 - loopany 开源项目调研.md2026-08-17 - loopany 开源项目调研.md
+  - /root/vault/2-Areas/AI-Agent-研究/2026-08-22 - openai-codex - GitHub 仓库分析.md2026-08-22 - openai-codex - GitHub 仓库分析.md
+  - /root/vault/2-Areas/AI-Agent-研究/2026-07-25 - Multica - GitHub 仓库分析.md2026-07-25 - Multica - GitHub 仓库分析.md
 ---
 
 # OpenRig — 多智能体编排层（秦睦迪 文章解读）

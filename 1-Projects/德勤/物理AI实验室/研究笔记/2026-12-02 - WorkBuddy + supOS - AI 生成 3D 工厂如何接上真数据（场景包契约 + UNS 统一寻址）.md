@@ -8,9 +8,9 @@ source_url: https://mp.weixin.qq.com/s/iqdey6qHnh9hH8KtcLtOQA
 verified: 2026-12-02（GitHub API + 官网/公开报道核实）
 tags: [工业AI, 数字孪生, Agent交付契约, UNS统一命名空间, 场景包规范, supOS, 开源项目, 物理AI, 上下文工程, 实体对齐]
 related:
-  - /root/vault/2-Areas/公众号文章/2026-11-30 - WorkBuddy + SupOS：一句话生成 3D 工厂，还能接上现场数据.md
-  - /root/vault/2-Areas/AI-Agent-研究/2026-12-02 - Scenario for Blender - MCP 把生成式 AI 嵌进专业软件的范式（附 GitHub 核实与德勤借鉴点）.md
-  - /root/vault/2-Areas/AI-Agent-研究/2026-11-30 - Datawhale Dive into Embodied AI 开源教程 - 具身智能中文工程教程体系与德勤 Physical AI 借鉴点.md
+  - /root/vault/1-Projects/德勤/物理AI实验室/公众号文章/2026-11-30 - WorkBuddy + SupOS：一句话生成 3D 工厂，还能接上现场数据.md
+  - /root/vault/1-Projects/德勤/物理AI实验室/研究笔记/2026-12-02 - Scenario for Blender - MCP 把生成式 AI 嵌进专业软件的范式（附 GitHub 核实与德勤借鉴点）.md
+  - /root/vault/1-Projects/德勤/物理AI实验室/研究笔记/2026-11-30 - Datawhale Dive into Embodied AI 开源教程 - 具身智能中文工程教程体系与德勤 Physical AI 借鉴点.md
   - /root/vault/1-Projects/求职-金融知识工程/2026-12-02 - 何四燕_金融行业知识工程岗_匹配分析.md
 ---
 

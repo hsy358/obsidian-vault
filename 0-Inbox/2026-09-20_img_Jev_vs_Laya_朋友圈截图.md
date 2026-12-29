@@ -46,7 +46,7 @@ next_actions:
 okf_metadata:
   schema: okf-v0.1-inspired
   sidecar_for: 2026-09-20_img_Jev_vs_Laya_朋友圈截图.jpg
-  cross_reference: "/root/vault/2-Areas/公众号文章/2026-09-20 - Meta 发布SAM 3.1，有点像图像界的Jev？.md"
+  cross_reference: "/root/vault/2-Areas/公众号文章/2026-09-20 - Meta 发布SAM 3.1，有点像图像界的Jev？.md2026-09-20 - Meta 发布SAM 3.1，有点像图像界的Jev？.md"
 ---
 
 # 三年心血 Jev 模型爆火，败给 3 天开源 Laya —— 内容摘要

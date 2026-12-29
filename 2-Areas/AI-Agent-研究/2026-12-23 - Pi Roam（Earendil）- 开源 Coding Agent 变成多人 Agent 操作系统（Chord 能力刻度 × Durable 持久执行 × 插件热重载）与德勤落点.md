@@ -21,7 +21,7 @@ related_notes:
   - 2026-11-30 - Agnes Harness (AGH) 分析 - 账本权威内核 + 双系统 + 受治理 RSI 与德勤调度内核对照.md
   - 2026-12-22 - Vork（Voyager）- Rust 写的 AI Agent 专用 3D VFX 渲染引擎（可证伪验收 × 场景即代码 × 基准诚实披露）与德勤落点.md
   - 2026-12-12 - World Labs Atlas - 自回归视角合成统一 3D 重建与生成 与德勤 Physical AI 落点.md
-source_article: /root/vault/2-Areas/公众号文章/2026-12-22 - Pi ！开源 Coding Agent 成为操作系统！.md
+source_article: /root/vault/2-Areas/公众号文章/2026-12-22 - Pi ！开源 Coding Agent 成为操作系统！.md2026-12-22 - Pi ！开源 Coding Agent 成为操作系统！.md
 ---
 
 # Pi Roam —— 从「一个人的极简终端 Agent」到「多人共处的 Agent 操作系统」

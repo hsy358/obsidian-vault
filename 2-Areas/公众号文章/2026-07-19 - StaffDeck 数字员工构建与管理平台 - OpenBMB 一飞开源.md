@@ -242,7 +242,7 @@ DETACH=1 scripts/dev_up.sh
 ### 相关 vault 资源
 
 - `/root/vault/1-Projects/德勤/AI-Native/` —— AgentSpace 部署笔记 + AgentRouter 验证
-- `/root/vault/2-Areas/AI-Agent-研究/2026-07-09 - Yuxi - Deep Research.md`
+- `/root/vault/2-Areas/AI-Agent-研究/2026-07-09 - Yuxi - Deep Research.md2026-07-09 - Yuxi - Deep Research.md`
 - `/root/vault/1-Projects/股票-A股/改进记录/strategy_improvements.md`
 - `/root/AgentSpace/` —— 本地自托管 Agent 平台（端口 1455）
 

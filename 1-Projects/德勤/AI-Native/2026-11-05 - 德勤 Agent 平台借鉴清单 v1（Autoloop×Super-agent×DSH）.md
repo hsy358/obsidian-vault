@@ -199,7 +199,7 @@ related_notes:
 ## 附三：对标更新（2026-12-04 晚）—— CAD AI 生态与「门」式凭据隔离
 
 > 依据：公众号「壳子AI日记」《吃透这 10 个 CAD AI skill》(2026-12-03) + `github.com/earthtojake/text-to-cad`（★28,110 / MIT）实测核验。
-> 详见 → 《2-Areas/AI-Agent-研究/2026-12-04 - 10 个 CAD AI Skill 清单 + text-to-cad 多宿主中立路线与「门」式凭据隔离 - 德勤落点.md》
+> 详见 → 《1-Projects/德勤/物理AI实验室/研究笔记/2026-12-04 - 10 个 CAD AI Skill 清单 + text-to-cad 多宿主中立路线与「门」式凭据隔离 - 德勤落点.md》
 
 **新增 P0-11：「门」式凭据隔离 —— 关掉 Super-agent 遗留四问之一**
 
@@ -234,7 +234,7 @@ related_notes:
 ### 附三·补：CAD Agent 项目 CadAgent（2026-12-04 晚追加）
 
 > 依据：`github.com/SSSSSia/CadAgent`（MIT / Python / ★10，2026-05-21 建仓）+ 公众号《AI Agent 开始画机械零件》(2026-09-26)，已逐文件核验。
-> 详见 → 《2-Areas/AI-Agent-研究/2026-12-04 - CadAgent（FreeCAD 插件）分析 - ReAct 循环 × 快照回滚 × 分级质量门禁与德勤内核的同构与分歧.md》
+> 详见 → 《1-Projects/德勤/物理AI实验室/研究笔记/2026-12-04 - CadAgent（FreeCAD 插件）分析 - ReAct 循环 × 快照回滚 × 分级质量门禁与德勤内核的同构与分歧.md》
 
 **P0-11 补强（attempt 级 fencing 有了第二个独立证据）**
 CadAgent 的 ReAct 循环 = 同一任务的第 1/2/N 次尝试 → **不做 attempt 级 fencing，第 1 轮迟到的修正结果会覆盖第 2 轮进展，模型收到矛盾反馈 → 循环发散**。
@@ -270,7 +270,7 @@ CadAgent ADR 0001「跑在 FreeCAD 自带 Python → HTTP 用 urllib 不假设�
 ### 附四：Forma（Rust 无头 3D 引擎）补强（2026-12-06 追加）
 
 > 依据：`github.com/wrong-nebula/forma`（**GPL-3.0-or-later** / Rust / ★9,936 / 2026-12-02 建仓）+ 公众号《仅仅 1.7 MB，狂揽 8.2K Star》(2026-12-05)，已逐文件核验（README / LICENSE / Cargo.toml / architecture.md / why-forma.md / goal-planner README）。
-> 详见 → 《2-Areas/AI-Agent-研究/2026-12-06 - Forma - Rust 无头 3D 引擎（1.7MB）与德勤执行器契约 能力声明 产物 receipt 的落点.md》
+> 详见 → 《1-Projects/德勤/物理AI实验室/研究笔记/2026-12-06 - Forma - Rust 无头 3D 引擎（1.7MB）与德勤执行器契约 能力声明 产物 receipt 的落点.md》
 
 **P0-15：attempt fencing 的服务端侧三件套（补缺口 A + D）**
 Forma 的 goal planner 给出比我们自己设计的更完整的一组：
@@ -324,7 +324,7 @@ Forma 主仓 = **GPL-3.0-or-later**（copyleft）→ 🟡 黄灯：**只作独�
 ### 附五：Pascal Editor —— 「让软件对 AI 友好」的可执行规范（2026-12-06 追加）
 
 > 依据：`github.com/pascalorg/editor`（**MIT** / TypeScript / ★26,016 / 建仓 2025-10-16）+ 小红书《2.6 万 Star！AI 原生建筑设计软件来了》(2026-12-06, NOTE YANG)，已逐文件核验（README / DECISIONS.md / skills/*/SKILL.md / VALIDATION.md / packages/mcp 源码 / npm registry）。
-> 详见 → 《2-Areas/AI-Agent-研究/2026-12-06 - Pascal Editor - AI 原生建筑设计软件与德勤执行器契约落点.md》
+> 详见 → 《1-Projects/德勤/物理AI实验室/研究笔记/2026-12-06 - Pascal Editor - AI 原生建筑设计软件与德勤执行器契约落点.md》
 
 **P0-20：能力声明从「布尔堆」升级为「逐操作三元注解 + 书面理由」（补缺口 E，第三例且最完整）**
 Pascal 对 **106 个 MCP 工具逐个标注** `readOnlyHint` / `destructiveHint` / `openWorldHint`，且**每条注解都要写非空理由**（`plugin-evals/tool-annotation-justifications.json`，61 KB，有 live `tools/list` 回归测试守住）。

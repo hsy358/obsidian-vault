@@ -55,4 +55,4 @@ status: 已核实（GitHub API 逐文件读取 + 官方 README/ROADMAP/gaps/AGEN
 ---
 
 **完整研究笔记（含 L0–L6 分层表、AGENTS.md 条款逐条对照、19 个 MCP 工具详解、第三方实测汇总表、德勤落点 F1–F12）**：
-`/root/vault/2-Areas/AI-Agent-研究/2026-12-28 - WordCraft - 422 个命令驱动六个前端的 Rust 干净室文字处理器 与德勤文档交付链落点.md`
+`/root/vault/2-Areas/AI-Agent-研究/2026-12-28 - WordCraft - 422 个命令驱动六个前端的 Rust 干净室文字处理器 与德勤文档交付链落点.md2026-12-28 - WordCraft - 422 个命令驱动六个前端的 Rust 干净室文字处理器 与德勤文档交付链落点.md`

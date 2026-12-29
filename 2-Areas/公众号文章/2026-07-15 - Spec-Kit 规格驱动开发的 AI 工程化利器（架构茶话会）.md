@@ -157,7 +157,7 @@ cd my-project
 
 ### 关联 1：vs Goal-Driven Execution（MEMORY.md 7-9 从 Yuxi 借鉴的 4 条准则）
 
-`/root/vault/2-Areas/AI-Agent-研究/2026-07-09 - Yuxi - Deep Research.md` 里我从 Yuxi 的 AGENTS.md 提取了 4 条核心准则：
+`/root/vault/2-Areas/AI-Agent-研究/2026-07-09 - Yuxi - Deep Research.md2026-07-09 - Yuxi - Deep Research.md` 里我从 Yuxi 的 AGENTS.md 提取了 4 条核心准则：
 1. Think Before Coding（先把任务转成最小验收标准）
 2. Simplicity First（不写 speculative feature）
 3. Surgical Changes（只改必须改的）
@@ -171,7 +171,7 @@ cd my-project
 
 ### 关联 2：vs Vibe Coding 12 条天条（vault 5-28 笔记）
 
-`/root/vault/2-Areas/公众号文章/2026-05-28 - Vibe Coding错误率从85%降到8%：我只做了12条天条.md` —— **同一问题的两种解法**：
+`/root/vault/2-Areas/公众号文章/2026-05-28 - Vibe Coding错误率从85%降到8%：我只做了12条天条.md2026-05-28 - Vibe Coding错误率从85%降到8%：我只做了12条天条.md` —— **同一问题的两种解法**：
 - **天条款**（12 条规则）：用"行为边界"限制 AI 不要乱来（CLAUDE.md 里写死）
 - **Spec-Kit 款**：用"前置规格"先定义清楚再让 AI 干活
 
@@ -181,7 +181,7 @@ cd my-project
 
 ### 关联 3：vs Harness 设计（vault 5-24 笔记）
 
-`/root/vault/2-Areas/公众号文章/2026-05-24 - 都是 AI Coding，为什么 Java 体验差了一个量级？五条方法论帮你构建自己的 Harness 环境.md` —— Harness 是 AI 编码的"操作系统"层，Spec-Kit 是 harness 里的 **spec 层**具体实现。
+`/root/vault/2-Areas/公众号文章/2026-05-24 - 都是 AI Coding，为什么 Java 体验差了一个量级？五条方法论帮你构建自己的 Harness 环境.md2026-05-24 - 都是 AI Coding，为什么 Java 体验差了一个量级？五条方法论帮你构建自己的 Harness 环境.md` —— Harness 是 AI 编码的"操作系统"层，Spec-Kit 是 harness 里的 **spec 层**具体实现。
 
 → **战略视角**：Spec-Kit 不是替代 Claude Code / Cursor / OpenClaw，而是它们的"前置规范层"。跟 OpenClaw 的关系：**OpenClaw 是执行器，Spec-Kit 是规范源**，两者不冲突。
 

@@ -1,7 +1,7 @@
 ---
 type: article-metadata
 file_type: wechat
-file_path: /root/vault/2-Areas/公众号文章/2026-10-03 - 用 Pi 搭一个自己的 Agent：Skills、Extensions、Subagents 和定时任务.md
+file_path: /root/vault/2-Areas/公众号文章/2026-10-03 - 用 Pi 搭一个自己的 Agent：Skills、Extensions、Subagents 和定时任务.md2026-10-03 - 用 Pi 搭一个自己的 Agent：Skills、Extensions、Subagents 和定时任务.md
 source: 微信公众号
 uploaded_date: 2026-10-03
 title: 用 Pi 搭一个自己的 Agent：Skills、Extensions、Subagents 和定时任务

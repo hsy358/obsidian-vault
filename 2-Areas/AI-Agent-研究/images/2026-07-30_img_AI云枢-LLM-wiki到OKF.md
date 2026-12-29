@@ -61,7 +61,7 @@ classification: image
 tags: [OKF, LLM-wiki, 知识框架, 知识库, 格式标准化, Agent, Visualizer, AI云枢, 信息图, 待归档]
 status: archived
 archive_date: 2026-07-30
-archive_path: /root/vault/2-Areas/AI-Agent-研究/images/
+archive_path: /root/vault/1-Projects/德勤/物理AI实验室/研究笔记/images/
 archived_from: 0-Inbox
 ---
 
@@ -175,12 +175,12 @@ archived_from: 0-Inbox
 
 1. ✅ **本次已完成**：图归档 + sidecar + 结构化解析
 2. ⏳ **可选**：写一份 `/root/vault/6-System/standards/OKF-schema-何大人版.md`，明确 vault 的 OKF 字段规范（让左→中转换有标准）
-3. ⏳ **可选**：在 `/root/vault/2-Areas/AI-Agent-研究/` 下加一份 `2026-07-30 - 知识框架三段式（OKF 桥）+ 何大人 vault 现状映射.md`，把上面 3.1 / 3.2 表格展开
+3. ⏳ **可选**：在 `/root/vault/1-Projects/德勤/物理AI实验室/研究笔记/` 下加一份 `2026-07-30 - 知识框架三段式（OKF 桥）+ 何大人 vault 现状映射.md`，把上面 3.1 / 3.2 表格展开
 4. ⏳ **可选**：跟之前那张 SaaS 知识库图对比，整理成一份"**企业知识库完整架构**"对外讲稿（含 OKF 桥层 + 4 层架构图）
 
 ## 六、引用与可能延伸
 
-- **OKF 规范来源**：Google Cloud OKF v0.1（何大人 6-22 已研究，存档于 `2-Areas/AI-Agent-研究/2026-06-22 - Google Cloud OKF Open Knowledge Format.md`）
-- **OKF 与 vault 差异 audit**：`2-Areas/AI-Agent-研究/2026-06-22 - OKF 与 vault 差异 audit 表.md`
+- **OKF 规范来源**：Google Cloud OKF v0.1（何大人 6-22 已研究，存档于 `1-Projects/德勤/AI-Native/笔记/2026-06-22 - Google Cloud OKF Open Knowledge Format.md2026-06-22 - Google Cloud OKF Open Knowledge Format.md`）
+- **OKF 与 vault 差异 audit**：`1-Projects/德勤/AI-Native/笔记/2026-06-22 - OKF 与 vault 差异 audit 表.md2026-06-22 - OKF 与 vault 差异 audit 表.md`
 - **同主题前一张图**（今天归档）：SaaS 企业知识库技术全景（始图号）—— 4 层架构（生产端 → 治理 + 检索 → LLM Wiki 派生视图 → 用户体验）
 - **Harness Handbook resync**：今天归档的另一篇研究——**代码改了之后如何滚动知识**，正好对应右侧消费者 → 左侧的反馈

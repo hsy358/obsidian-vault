@@ -3,7 +3,7 @@ title: "OmniCAD-Skill —— 证据驱动二维 CAD 制图与验收（OQA 三层
 type: research-note
 created: 2026-12-16
 source_article: "https://mp.weixin.qq.com/s/iFQmSDJ_oAaA18ImbuTooQ"
-source_article_file: "2-Areas/公众号文章/2026-11-29 - AI 画的 CAD 图纸，终于能拿进 AutoCAD 改了.md"
+source_article_file: "1-Projects/德勤/物理AI实验室/公众号文章/2026-11-29 - AI 画的 CAD 图纸，终于能拿进 AutoCAD 改了.md"
 repo: "https://github.com/Haruhi764/OmniCAD-Skill"
 license: "MIT"
 tags: [CAD, Agent-Skills, 可证伪验收, OQA, 哈希锁, 交付物卫生, 德勤落点]
@@ -211,6 +211,6 @@ curl -s https://api.github.com/repos/Haruhi764/OmniCAD-Skill \
 
 ## 相关
 
-- 公众号原文（已归档）：`2-Areas/公众号文章/2026-11-29 - AI 画的 CAD 图纸，终于能拿进 AutoCAD 改了.md`
+- 公众号原文（已归档）：`1-Projects/德勤/物理AI实验室/公众号文章/2026-11-29 - AI 画的 CAD 图纸，终于能拿进 AutoCAD 改了.md`
 - 姊妹篇：《2026-12-03 - solidworks-automation-skill》《2026-12-06 - Forma / Sculta》《2026-12-06 - Pascal Editor》《2026-12-10 - Visualize》《2026-12-16 - Unitree RobotSkills》
 - 同作者姊妹项目：`Haruhi764/OmniSolidWorks-Skill`

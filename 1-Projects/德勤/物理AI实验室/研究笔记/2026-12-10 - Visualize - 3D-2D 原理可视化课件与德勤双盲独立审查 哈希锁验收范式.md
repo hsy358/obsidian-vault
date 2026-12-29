@@ -19,7 +19,7 @@ related_notes:
   - 2026-12-06 - Forma - Rust 无头 3D 引擎（1.7MB）与德勤执行器契约 能力声明 产物 receipt 的落点.md
   - 2026-12-03 - solidworks-automation-skill - Agent 驱动桌面 CAD 自动化与「工具成功≠任务成功」验收范式.md
   - 2026-11-30 - Apple HALO - 感知式人形机器人全身动作（纯仿真数据 + 零样本 sim2real 91%）与德勤 Physical AI 借鉴点.md
-source_article: /root/vault/2-Areas/公众号文章/2026-12-10 - Codex + Visualize，画3D原理图真的猛.md
+source_article: /root/vault/1-Projects/德勤/物理AI实验室/公众号文章/2026-12-10 - Codex + Visualize，画3D原理图真的猛.md
 ---
 
 # Visualize —— 一句话生成可交互、可离线播放的 3D/2D 原理课件
@@ -181,4 +181,4 @@ source_article: /root/vault/2-Areas/公众号文章/2026-12-10 - Codex + Visuali
 - SKILL.md（v3.2 全流程）：https://github.com/Aaryan1524/Visualize/blob/main/SKILL.md
 - QA 手册（验证员协议 / 修复循环 / 哈希锁）：https://github.com/Aaryan1524/Visualize/blob/main/references/studio-qa.md
 - 引擎与导演契约：https://github.com/Aaryan1524/Visualize/blob/main/references/studio-engines.md 、 `studio-director.md`
-- 公众号存档（本地）：`/root/vault/2-Areas/公众号文章/2026-12-10 - Codex + Visualize，画3D原理图真的猛.md`
+- 公众号存档（本地）：`/root/vault/1-Projects/德勤/物理AI实验室/公众号文章/2026-12-10 - Codex + Visualize，画3D原理图真的猛.md`

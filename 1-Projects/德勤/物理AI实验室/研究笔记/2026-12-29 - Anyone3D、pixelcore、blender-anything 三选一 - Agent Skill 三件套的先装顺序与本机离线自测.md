@@ -13,7 +13,7 @@ status: 已实装 Anyone3D 并离线自测通过
 另外两个不并行装：**pixelcore 排第二**（与德勤主线不重合，但零依赖、最好跑），**blender-anything 排第三**（前置条件最重：Blender 5 + 手机视频 + 已知尺寸）。
 
 本机安装位置：`/root/.openclaw/workspace/skills/anyone3d`（MIT，17MB，已装为 OpenClaw skill，`SKILL.md` 前置元数据齐全 → OpenClaw 可直接认）。
-本机证据产物：`/root/.openclaw/workspace/tmp/anyone3d-demo/test job/scanDemo/`（Head.blend 12MB + 5 视图 + metrics.json + reopened.json），已把渲染与 JSON 复制到 vault `2-Areas/AI-Agent-研究/anyone3d-demo-2026-12-29/`。
+本机证据产物：`/root/.openclaw/workspace/tmp/anyone3d-demo/test job/scanDemo/`（Head.blend 12MB + 5 视图 + metrics.json + reopened.json），已把渲染与 JSON 复制到 vault `1-Projects/德勤/物理AI实验室/研究笔记/anyone3d-demo-2026-12-29/`。
 
 ---
 

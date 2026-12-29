@@ -83,7 +83,7 @@ tags: [deepseek, harness, ai-agent, research, 2026-08-14]
 
 - **部署报告（2026-08-15）**：[`部署报告.md`](./部署报告.md) — 含完整步骤、命令、自验、教训
 - 文章原文 HTML 副本：`/tmp/wx_deepseek-harness-infoq.html`
-- 文章归档：`/root/vault/2-Areas/公众号文章/2026-08-14 - InfoQ-DeepSeek把Harness开源了：模型、工具、AgentLoop全是插件.md`
+- 文章归档：`/root/vault/1-Projects/德勤/物理AI实验室/公众号文章/2026-08-14 - InfoQ-DeepSeek把Harness开源了：模型、工具、AgentLoop全是插件.md`
 - SOP 来源：`/root/.hermes/skills/third-party-deployment-sop/`
 - 类似不部署后改部署案例：
   - `ego-lite`（2026-08-08）— macOS 桌面应用，公众号文章归档

@@ -24,7 +24,7 @@ okf_metadata:
   added_by: openclaw-2026-07-02
 related:
   - /root/vault/1-Projects/德勤/AI-Native/笔记/2026-07-01 - 第一阶段开源研究清单 v3.md
-  - /root/vault/2-Areas/公众号文章/2026-07-02 - AIGC开源推荐-第一个真正的Agent RuntimeOS.md
+  - /root/vault/2-Areas/公众号文章/2026-07-02 - AIGC开源推荐-第一个真正的Agent RuntimeOS.md2026-07-02 - AIGC开源推荐-第一个真正的Agent RuntimeOS.md
 ---
 
 # 又一个神级 skill 夯爆了

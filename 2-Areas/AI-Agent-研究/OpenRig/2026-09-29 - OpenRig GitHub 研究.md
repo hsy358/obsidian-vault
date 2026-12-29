@@ -1,7 +1,7 @@
 ---
 type: project-research
 file_type: markdown
-file_path: /root/vault/2-Areas/AI-Agent-研究/OpenRig/2026-09-29 - OpenRig GitHub 研究.md
+file_path: /root/vault/1-Projects/德勤/物理AI实验室/研究笔记/OpenRig/2026-09-29 - OpenRig GitHub 研究.md
 source: 微信转发 + GitHub
 uploaded_date: 2026-09-29
 title: OpenRig - 多Agent编排工具

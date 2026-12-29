@@ -3,7 +3,7 @@ title: "SolidCraft：纯 Rust 开源参数化 3D CAD + MCP"
 type: document
 source: video
 file_type: md
-file_path: /root/vault/2-Areas/AI-Agent-研究/2026-10-28 - SolidCraft - 纯 Rust 参数化 3D CAD 与 MCP Agent 接入.md
+file_path: /root/vault/1-Projects/德勤/物理AI实验室/研究笔记/2026-10-28 - SolidCraft - 纯 Rust 参数化 3D CAD 与 MCP Agent 接入.md
 uploaded_date: 2026-10-28
 title_short: "SolidCraft 研究笔记"
 description: "SolidCraft 全面调研：tangency-labs/solidcraft 真实数据核实、MCP 工具集与安全模型、五层架构、几何内核 SolidCore、部署可行性，以及对德勤 Agent 执行器抽象层的借鉴点"

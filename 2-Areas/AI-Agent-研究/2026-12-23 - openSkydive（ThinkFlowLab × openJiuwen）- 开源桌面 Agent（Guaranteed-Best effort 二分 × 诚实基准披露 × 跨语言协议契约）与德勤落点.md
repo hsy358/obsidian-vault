@@ -21,7 +21,7 @@ related_notes:
   - 2026-12-22 - Vork（Voyager）- Rust 写的 AI Agent 专用 3D VFX 渲染引擎（可证伪验收 × 场景即代码 × 基准诚实披露）与德勤落点.md
   - 2026-12-23 - Pi Roam（Earendil）- 开源 Coding Agent 变成多人 Agent 操作系统（Chord 能力刻度 × Durable 持久执行 × 插件热重载）与德勤落点.md
   - 2026-12-24 - MiniSkydive（MiG-NJU）开源全双工桌面 Agent - Fast/Deep 双模 × 端侧 ASR × Computer Memory × 自建 Skydive-Arena 与德勤落点.md
-source_article: /root/vault/2-Areas/公众号文章/2026-12-18 - openSkydive 开源了！动动嘴，让 AI 帮你操作电脑.md
+source_article: /root/vault/2-Areas/公众号文章/2026-12-18 - openSkydive 开源了！动动嘴，让 AI 帮你操作电脑.md2026-12-18 - openSkydive 开源了！动动嘴，让 AI 帮你操作电脑.md
 ---
 
 # openSkydive —— 桌面 Agent 第一次把「保证 / 尽力」和「基准怎么测的」写进了产品文档
