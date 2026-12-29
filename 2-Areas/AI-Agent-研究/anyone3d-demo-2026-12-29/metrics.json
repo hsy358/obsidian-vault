@@ -1,0 +1,28 @@
+{
+  "mode": "scan",
+  "ipd_mm": 63.0,
+  "landmark_rms": {
+    "before_mm": 0.001,
+    "after_mm": 0.0
+  },
+  "oral": {
+    "seam_points": 107,
+    "vertices_added": 105,
+    "width_mm": 53.491,
+    "opening_mm": 16.641,
+    "crowns": 28
+  },
+  "vertices": 86459,
+  "triangles": 172704,
+  "flips_smile_jaw": {
+    "1/0": 0,
+    "0.5/0": 0,
+    "0/0.25": 0,
+    "0/0.5": 0,
+    "0/0.75": 0,
+    "0/1": 0,
+    "0.5/0.5": 0
+  },
+  "smile_travel_mm": 8.732174523174763,
+  "jaw_travel_mm": 13.228494673967361
+}

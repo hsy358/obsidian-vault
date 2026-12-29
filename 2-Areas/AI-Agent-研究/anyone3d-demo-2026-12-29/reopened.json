@@ -1,0 +1,25 @@
+{
+  "vertices": 86459,
+  "triangles": 172704,
+  "flips_smile_jaw": {
+    "1/0": 0,
+    "0.5/0": 0,
+    "0/0.25": 0,
+    "0/0.5": 0,
+    "0/0.75": 0,
+    "0/1": 0,
+    "0.5/0.5": 0
+  },
+  "smile_travel_mm": 8.732174523174763,
+  "jaw_travel_mm": 13.228494673967361,
+  "packed_images": 4,
+  "oral_objects": [
+    "Lip roll and oral lining",
+    "Lower gum",
+    "Lower teeth",
+    "Tongue",
+    "Upper gum",
+    "Upper teeth"
+  ],
+  "camera": "ORTHO"
+}
