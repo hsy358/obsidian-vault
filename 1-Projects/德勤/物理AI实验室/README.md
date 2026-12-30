@@ -2,10 +2,10 @@
 title: 德勤 物理 AI 实验室 —— 资料库总索引
 type: project-index
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2026-12-30
 tags: [德勤, 物理AI, physical-ai, 具身智能, 仿真, 数字人, 索引]
 scope: /root/vault/1-Projects/德勤/物理AI实验室/
-total: 60
+total: 62
 ---
 
 # 🧪 德勤 物理 AI 实验室 —— 资料库总索引
@@ -18,8 +18,8 @@ total: 60
 ```
 德勤/物理AI实验室/
 ├── README.md            # 本页（总索引 + 收录标准 + 归档规则）
-├── 公众号文章/           # 28 篇原始文章存档（原文 + 本地化图片）
-├── 研究笔记/             # 32 篇核实笔记（事实卡 + 德勤落点 + 口径纪律）
+├── 公众号文章/           # 29 篇原始文章存档（原文 + 本地化图片）
+├── 研究笔记/             # 33 篇核实笔记（事实卡 + 德勤落点 + 口径纪律）
 └── 报告/                 # 交付物（预留；现有 NemoClaw Physical AI 提案见 ../NemoClaw-Physical-AI/报告/）
 ```
 
@@ -38,7 +38,7 @@ total: 60
 
 ---
 
-# 📂 分类索引（60 篇）
+# 📂 分类索引（62 篇）
 
 ## A · 具身智能与机器人本体（6 篇）
 
@@ -52,7 +52,7 @@ total: 60
 | [潜界 Versal](公众号文章/2026-12-25 - 仅用开源数据打穿具身预训练，潜界开源Versal，给Agent一双听话的「手」.md) | 跨本体预训练 + 通用动作接口 |
 
 **研究笔记**：[Robot Harnesses 29 项盘点](研究笔记/2026-11-30 - Robot Harnesses 29 项盘点 - 具身智能 Harness 格局与德勤执行器抽象层借鉴.md) · [Datawhale 具身教程](研究笔记/2026-11-30 - Datawhale Dive into Embodied AI 开源教程 - 具身智能中文工程教程体系与德勤 Physical AI 借鉴点.md) · [Antigravity Robotics Plugin](研究笔记/2026-12-15 - Google Antigravity Robotics Plugin - 具身 Agent 的技能化封装与德勤 Physical AI 落点.md) · [Unitree RobotSkills](研究笔记/2026-12-16 - Unitree RobotSkills - 宇树官方机器人技能库（SKILL 规范 × 拒绝语义 × MCP 导航 × 哈希锁经验库）与德勤 Physical AI 落点.md) · [Versal 通用动作接口](研究笔记/2026-12-26 - 潜界 Versal 通用动作接口 - 跨本体预训练 + 异步双系统 + Learning from Agent Corrections 与德勤 Physical AI 借鉴点.md)
-## B · 物理引擎与仿真（5 篇）
+## B · 物理引擎与仿真（6 篇）
 
 | 文件 | 一句话 |
 |---|---|
@@ -61,8 +61,9 @@ total: 60
 | [MotrixSim 1.1](公众号文章/2026-12-25 - 拧灯泡、摸盲文、挤海绵...MotrixSim 1.1 超能进化：刚柔泥都能训.md) | 刚体 + 柔性体 + 视触觉三件套 |
 | [WorkBuddy + SupOS](公众号文章/2026-11-30 - WorkBuddy + SupOS：一句话生成 3D 工厂，还能接上现场数据.md) | 3D 工厂接真数据 |
 | [Vork](公众号文章/2026-12-04 - Vork，一个专门为 AI Agent 打造的 3D 引擎，用 Rust 和 GPU 让 AI 自己做动画、渲染视频.md) | Rust + GPU 的 Agent 专用 3D/VFX 引擎 |
+| [NVIDIA Narcissus](公众号文章/2026-12-18 - NVIDIA开源Narcissus：从任意视频为任意机器人构建仿真环境，让智能体在从仿真到现实的迁移中演进.md) | 视频→可执行数字孪生；真机日志回灌校准 |
 
-**研究笔记**：[MotrixSim 1.1](研究笔记/2026-12-29 - MotrixSim 1.1（Motphys）- 刚柔泥三件套齐活的物理引擎与德勤 Physical AI 落点.md) · [SimFactory 虚拟工厂](研究笔记/2026-12-24 - SimFactory（HoneyMeta）开源虚拟工厂 - 工艺因果仿真 × 真协议 × 五级故障注入 × ground-truth 标签与德勤落点.md) · [Talos Engine](研究笔记/2026-12-22 - Talos Engine（Cadarn）- Rust 写的 AI 原生游戏与训练仿真引擎（Argus 可见性层 × 确定性验收 × 数字孪生插件）与德勤落点.md) · [WorkBuddy + supOS](研究笔记/2026-12-02 - WorkBuddy + supOS - AI 生成 3D 工厂如何接上真数据（场景包契约 + UNS 统一寻址）.md) · [Vork](研究笔记/2026-12-22 - Vork（Voyager）- Rust 写的 AI Agent 专用 3D VFX 渲染引擎（可证伪验收 × 场景即代码 × 基准诚实披露）与德勤落点.md)
+**研究笔记**：[Narcissus](研究笔记/2026-12-30 - NVIDIA Narcissus - 任意视频到任意机器人的可执行数字孪生（五阶段门禁 × 九类硬件扰动 × 真机反馈双循环）与德勤 Physical AI 落点.md) · [MotrixSim 1.1](研究笔记/2026-12-29 - MotrixSim 1.1（Motphys）- 刚柔泥三件套齐活的物理引擎与德勤 Physical AI 落点.md) · [SimFactory 虚拟工厂](研究笔记/2026-12-24 - SimFactory（HoneyMeta）开源虚拟工厂 - 工艺因果仿真 × 真协议 × 五级故障注入 × ground-truth 标签与德勤落点.md) · [Talos Engine](研究笔记/2026-12-22 - Talos Engine（Cadarn）- Rust 写的 AI 原生游戏与训练仿真引擎（Argus 可见性层 × 确定性验收 × 数字孪生插件）与德勤落点.md) · [WorkBuddy + supOS](研究笔记/2026-12-02 - WorkBuddy + supOS - AI 生成 3D 工厂如何接上真数据（场景包契约 + UNS 统一寻址）.md) · [Vork](研究笔记/2026-12-22 - Vork（Voyager）- Rust 写的 AI Agent 专用 3D VFX 渲染引擎（可证伪验收 × 场景即代码 × 基准诚实披露）与德勤落点.md)
 ## C · 数字人与 3D 资产（10 篇）
 
 | 文件 | 一句话 |
@@ -118,6 +119,7 @@ total: 60
 | Unitree RobotSkills | SKILL 规范 + 拒绝语义 + MCP 导航 + 哈希锁经验库 |
 | Versal 通用动作接口 | 跨本体预训练 + 异步双系统 + 从 Agent 纠错中学习 |
 | MotrixSim 1.1 | **接触精度 p95 = 仿真可信度分级模板**；域随机化覆盖表；故障归因手册 |
+| NVIDIA Narcissus | **harness = playbook + 工具包 + 自动门禁**（消融 0/5→5/5）；九类硬件扰动 × 共享 guard；真机日志回灌 110mm→4.1mm；⚠️ **代码尚未发布** |
 | SimFactory 虚拟工厂 | 工艺因果仿真 + 五级故障注入 + ground-truth 标签 |
 | Talos Engine | Argus 可见性层 + 确定性验收 + 数字孪生插件 |
 | Vork | 可证伪验收 + 场景即代码 + 基准诚实披露 |
